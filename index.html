@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JLPT N3 · Interactive Self-Learning Practice (文字・語彙 / 文法 / 読解)</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <!-- Top Sticky Header -->
+  <header class="app-header">
+    <div class="container">
+      <div class="header-inner">
+        <!-- Brand & Dynamic Title -->
+        <div class="brand-group">
+          <div class="logo-badge">N3</div>
+          <div>
+            <div class="brand-title-row">
+              <h1 id="header-main-title" class="brand-title">
+                JLPT N3 · July 2024 · Vocabulary (文字・語彙)
+              </h1>
+              <span id="score-mode-badge" class="mode-badge mode-badge--exam">
+                Exam Mode (Answers Hidden)
+              </span>
+            </div>
+            <p id="header-subtitle" class="brand-subtitle">
+              73 Non-Listening Questions · Choukai Excluded · 100% Offline
+            </p>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="header-controls">
+          <div class="exam-select-wrap">
+            <label for="exam-select" class="exam-select-label">Exam</label>
+            <select id="exam-select" class="exam-select"></select>
+          </div>
+
+          <!-- Show Answers & Explanations Toggle -->
+          <div class="toggle-pill">
+            <label for="toggle-show-answers" class="toggle-label">
+              <span class="toggle-text">Show Answers &amp; Explanations</span>
+              <span class="switch">
+                <input type="checkbox" id="toggle-show-answers">
+                <span class="slider slider--emerald"></span>
+              </span>
+            </label>
+          </div>
+
+          <!-- Hide Options Toggle -->
+          <div class="toggle-pill">
+            <label for="toggle-hide-choices" class="toggle-label">
+              <span class="toggle-text toggle-text--muted">Hide Options</span>
+              <span class="switch switch--sm">
+                <input type="checkbox" id="toggle-hide-choices">
+                <span class="slider slider--indigo"></span>
+              </span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section Switcher Bar (Vocabulary / Grammar / Reading / All — No Listening) -->
+  <nav class="section-nav">
+    <div class="container">
+      <div class="section-nav-inner">
+        <div class="section-tabs">
+          <button id="tab-section-vocabulary" data-section="vocabulary" type="button" class="section-tab-btn is-active">
+            <span>🈶</span>
+            <span>Vocabulary (文字・語彙 Q1~35)</span>
+          </button>
+          <button id="tab-section-grammar" data-section="grammar" type="button" class="section-tab-btn">
+            <span>🧩</span>
+            <span>Grammar (文法 Q1~22)</span>
+          </button>
+          <button id="tab-section-reading" data-section="reading" type="button" class="section-tab-btn">
+            <span>📖</span>
+            <span>Reading (読解 Q23~38)</span>
+          </button>
+          <button id="tab-section-all" data-section="all" type="button" class="section-tab-btn">
+            <span>✨</span>
+            <span>All Sections (73 Qs)</span>
+          </button>
+        </div>
+
+        <div class="section-status-pill">
+          <span class="pulse-dot"></span>
+          <span id="active-section-desc">Active: Vocabulary (Q1~Q35 · 35 Questions)</span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Real-time Score & Progress Bar -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-inner">
+        <div class="stats-cards">
+          <div class="stat-box">
+            <span class="stat-label">Answered</span>
+            <span id="stat-answered" class="stat-value">0 / 35</span>
+          </div>
+          <div class="stat-box stat-box--indigo">
+            <span class="stat-label">Raw Score</span>
+            <span id="stat-score" class="stat-value">? / 35</span>
+          </div>
+          <div class="stat-box stat-box--emerald">
+            <span class="stat-label">Correct</span>
+            <span id="stat-correct" class="stat-value">? / 35</span>
+          </div>
+          <div class="stat-box stat-box--purple">
+            <span class="stat-label">Accuracy</span>
+            <span id="stat-accuracy" class="stat-value">--%</span>
+          </div>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-header">
+            <span>Section Progress</span>
+            <span id="stat-progress-label" class="progress-label-bold">35 Questions</span>
+          </div>
+          <div class="progress-track">
+            <div id="stat-progress-bar" class="progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="action-buttons">
+          <button id="btn-reset" type="button" class="btn-reset">Reset Answers</button>
+          <button id="btn-submit-exam" type="button" class="btn-submit">Submit &amp; Grade Exam</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter Bar -->
+  <nav class="filter-bar">
+    <div class="container">
+      <div class="filter-scroll custom-scrollbar">
+        <button data-filter="all" type="button" class="filter-btn is-active">All Questions</button>
+        <button data-filter="unanswered" type="button" class="filter-btn">Unanswered</button>
+        <button data-filter="answered" type="button" class="filter-btn">Answered</button>
+        <button data-filter="flagged" type="button" class="filter-btn">★ Bookmarked</button>
+        <button data-filter="incorrect" type="button" class="filter-btn">✕ Incorrect Only</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content Layout -->
+  <main class="main-layout">
+    <div class="container">
+      <div class="layout-grid">
+        <!-- Questions Stream -->
+        <section>
+          <div id="questions-container"></div>
+        </section>
+
+        <!-- Sticky OMR Sidebar -->
+        <aside>
+          <div class="sidebar-sticky">
+            <div class="omr-card">
+              <div class="omr-header">
+                <h2 class="omr-title">Question Navigator (OMR)</h2>
+                <span id="grid-nav-range" class="omr-range">V01–V35</span>
+              </div>
+
+              <div id="grid-nav-container" class="omr-scroll-wrap custom-scrollbar"></div>
+
+              <div class="omr-legend">
+                <div class="legend-item">
+                  <span class="legend-swatch" style="background: var(--slate-200);"></span>
+                  <span>Unanswered</span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-swatch" style="background: var(--indigo-600);"></span>
+                  <span>Answered</span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-swatch" style="background: var(--emerald-500);"></span>
+                  <span>Correct</span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-swatch" style="background: var(--rose-500);"></span>
+                  <span>Incorrect</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tips-card">
+              <h3 class="tips-heading">Offline Study Tips</h3>
+              <p class="tips-text">
+                Aktifkan <strong>Show Answers &amp; Explanations</strong> untuk melihat kunci jawaban, terjemahan bahasa Indonesia, catatan kosakata/tata bahasa, serta pembahasan lengkap.
+              </p>
+              <div class="tips-footer">
+                <span>🔊 Klik tombol speaker untuk pelafalan TTS Jepang (ja-JP)</span>
+                <span>⌨️ Tekan tombol angka <strong>1–4</strong> untuk menjawab kartu aktif</span>
+                <span>📘 Choukai (Listening) dikecualikan (73 soal: 文字・語彙 / 文法 / 読解)</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal: Exam Score & Evaluation Report -->
+  <div id="modal-result" class="modal-overlay hidden">
+    <div class="modal-result-box">
+      <div class="modal-icon-circle">📊</div>
+      <h3 id="modal-title" style="margin:0; font-size:1.35rem; font-weight:900;">JLPT N3 Score Report</h3>
+      <p id="modal-subtitle" style="margin:0.25rem 0 0; font-size:0.78rem; color:var(--slate-500);">
+        Non-Listening Performance Summary (Choukai Excluded)
+      </p>
+
+      <div class="modal-score-panel">
+        <span style="display:block; font-size:0.7rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:var(--slate-400);">
+          Section Raw Score
+        </span>
+        <div id="modal-score-total" class="modal-score-big">0 / 35</div>
+        <div id="modal-jlpt-level" style="margin-top:0.35rem;">Evaluating...</div>
+      </div>
+
+      <div class="modal-grid-2">
+        <div class="modal-stat-card modal-stat-card--emerald">
+          <span>Correct Questions</span>
+          <span id="modal-score-correct" class="modal-stat-num">0 / 35</span>
+        </div>
+        <div class="modal-stat-card modal-stat-card--slate">
+          <span>Unanswered</span>
+          <span id="modal-score-unanswered" class="modal-stat-num">0</span>
+        </div>
+        <div class="modal-stat-card modal-stat-card--indigo">
+          <span>Est. Language Knowledge (/60)</span>
+          <span id="modal-scaled-lang" class="modal-stat-num">-- / 60</span>
+        </div>
+        <div class="modal-stat-card modal-stat-card--indigo">
+          <span>Est. Reading (/60)</span>
+          <span id="modal-scaled-reading" class="modal-stat-num">-- / 60</span>
+        </div>
+      </div>
+
+      <div id="modal-score-breakdown" class="modal-breakdown-list"></div>
+      <p style="margin:0 0 1rem; font-size:0.7rem; color:var(--slate-400);">
+        Note: Estimated JLPT scaled scores (/60 per non-listening section) are proportional approximations; official JLPT uses IRT scaling.
+      </p>
+
+      <div class="modal-actions-row">
+        <button id="modal-btn-review" type="button" class="close-modal-btn btn-modal-dark">
+          Review Answers &amp; Explanations
+        </button>
+        <button id="modal-btn-next-section" type="button" class="btn-modal-primary">
+          Proceed to Grammar ➔
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Offline Data Bundle + App Script -->
+  <script src="data/bundle.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

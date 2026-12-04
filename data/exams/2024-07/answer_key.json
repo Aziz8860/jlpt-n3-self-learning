@@ -1,0 +1,747 @@
+{
+  "exam_id": "2024-07",
+  "title": "JLPT N3 · July 2024 Answer Key & Indonesian Explanations",
+  "language": "id",
+  "source": "answer keys/jlpt-n3-2024-07 (ans).pdf",
+  "source_errata_notes": [
+    "G15 (文法 問題2 Q15): PDF kunci jawaban tidak resmi JLPTMogi menuliskan nomor 4 (スピードを速くする) sebagai ★ pada urutan [3 使う][1 とか][2 歩く][4★ スピードを速くする]. Karena pola soal adalah ＿ ＿ ★ ＿ (★ berada di slot ke-3), posisi ★ yang benar adalah opsi 2 (歩く). Diperbaiki menjadi 2.",
+    "R26 (読解 問題4 Q26): PDF kunci jawaban tidak resmi JLPTMogi menuliskan opsi 3 (30分前に飲む), padahal teks menjelaskan efek kafein muncul ~30 menit setelah diminum (飲んでから約30分後に出る) sehingga jika diminum sebelum/tepat sebelum tidur siang (昼寝の前／直前), akan terbangun alami dalam ~30 menit (30分ぐらいで自然に目が覚める). Diperbaiki menjadi 4."
+  ],
+  "passage_translations": {
+    "G_M3": "Teman Saya\nOleh: Miller Jonathan\n\nSaya sering pergi ke kedai kopi kecil di dekat lingkungan tempat tinggal saya. Manajer kedai tersebut adalah seorang pria berusia 70 tahun bernama Pak Hayashi. Pak Hayashi lebih tua 50 tahun dari saya, tetapi kami berteman.\n\nSaya mulai pergi ke kedai itu sekitar setengah tahun yang lalu. Setiap kali saya datang, Pak Hayashi selalu [19]. Karena itu, kami perlahan-lahan menjadi akrab.\n\nSaat tidak ada pelanggan lain, kami sering mengobrol. Pak Hayashi sangat tahu banyak tentang jenis-jenis kopi, sehingga saya pun menjadi sangat mengerti tentang kopi. Terkadang, saya juga berkonsultasi kepada Pak Hayashi mengenai hal-hal yang menyulitkan dalam kehidupan di Jepang. Pak Hayashi selalu memberi saya nasihat yang bagus. [20] Karena kami berdua sama-sama menyukai film, kami juga sering membicarakan soal film. Baru-baru ini, kami pergi menonton film bersama.\n\nDi Jepang, saya tidak pernah menyangka bisa mendapatkan teman [21] Pak Hayashi. Ini pertama kalinya saya mendapat teman yang jauh lebih tua, tetapi saya menyadari bahwa perbedaan usia tidaklah penting. Saya sangat bersyukur [22] Pak Hayashi di Jepang.",
+    "R_M4_1": "Kepada Bapak/Ibu yang dijadwalkan hadir pada Rapat Kepala Bagian,\nSaya ingin menyampaikan pemberitahuan mengenai Rapat Kepala Bagian lusa, Jumat tanggal 12.\n\nMenurut prakiraan cuaca, besok malam diperkirakan topan akan melintas di dekat Tokyo. Oleh karena itu, ada kemungkinan dampaknya masih tersisa pada transportasi umum hingga lusa. Jika prakiraan cuaca besok memastikan bahwa topan akan melintas di Tokyo, kami akan menunda rapat ke minggu depan. Pemberitahuan final akan kami kirimkan melalui email besok, Kamis tanggal 11 pukul 15:00.\n\nDemikian, terima kasih atas perhatiannya.\nDivisi Penjualan 1\nMaria Nomura",
+    "R_M4_2": "Cucu saya yang masih SMA berkata, \"Minggu depan aku mau ikut turnamen E-sports!\" Ketika dijelaskan bahwa itu adalah turnamen gim komputer, saya merasa heran (janggal). Mengapa hal tersebut bisa disebut turnamen olahraga (sports)?\n\nSetelah bertanya-tanya, ternyata dalam bahasa Inggris kata 'sports' juga memiliki makna aktivitas yang dinikmati dengan cara menang atau kalah sambil mematuhi aturan. Oleh karena itu, belakangan ini gim komputer pun disebut sebagai olahraga.\n\nSaya yang selama ini mengira olahraga hanyalah aktivitas menggerakkan tubuh merasa sangat terkejut.",
+    "R_M4_3": "Lomba Karaoke Bahasa Jepang untuk Mahasiswa Asing\nPencarian Peserta\n\nKami akan mengadakan \"Lomba Karaoke Bahasa Jepang untuk Mahasiswa Asing\" pada hari Sabtu, 29 Mei mulai pukul 13:00 di Ruang Kuliah Besar (A103).\nBagi yang ingin berpartisipasi, silakan tentukan lagu bahasa Jepang yang ingin dinyanyikan dan mendaftar di Bagian Mahasiswa Asing paling lambat hari Jumat, 7 Mei.\n\nSelain itu, waktu berkumpul pada hari H adalah pukul 12:00, tetapi bagi yang berminat, dapat berlatih di lokasi acara (A103) pada pagi harinya. Dalam kasus tersebut, waktu berkumpulnya adalah pukul 10:00. Bagi yang ingin berlatih, harap sekalian mendaftar latihan saat mendaftar keikutsertaan.\n\nKami tunggu partisipasinya.\n\nBagian Mahasiswa Asing",
+    "R_M4_4": "Mungkin banyak orang yang tidak minum kopi sebelum tidur karena kopi membuat susah tidur. Namun akhir-akhir ini, mulai sering dikatakan bahwa sebaiknya minum kopi sebelum tidur siang.\n\nTidur siang memang meningkatkan konsentrasi setelah bangun, tetapi tidur terlalu lama tidaklah baik. Oleh sebab itu, kita memanfaatkan efek kopi yang membuat mata terjaga. Efek ini muncul sekitar 30 menit setelah diminum, sehingga jika diminum sebelum tidur siang, Anda akan terbangun secara alami dalam waktu sekitar 30 menit.\n\nSilakan dicoba.",
+    "R_M5_1": "Saya sejak dulu ingin menanam sayuran sendiri. Karena rumah saya tidak memiliki halaman maupun balkon, ① saya sempat menyerah, namun bulan lalu saya mendengar cerita dari teman bahwa ia menanam bayam di dalam kamar. Jika bisa dilakukan di dalam ruangan, saya pun ingin mencobanya, lalu saya melakukan persiapan.\n\nSaya berpikir lingkungan yang mirip dengan luar ruangan akan bagus, jadi saya mulai menanam di dekat jendela, dan dalam 4 hari tunasnya mulai muncul. Saya senang melihatnya tumbuh sedikit demi sedikit. Akan tetapi, lama-kelamaan daunnya menguning, dan semuanya layu serta mati. Saya pikir mungkin cahaya mataharinya kurang.\n\n② Karena merasa kecewa, saya menelepon teman dan bertanya, lalu saya tahu bahwa saat malam tiba, bayam tidak boleh terkena cahaya. Dalam kasus saya, sepertinya cahaya lampu kamarlah yang tidak baik. Katanya teman saya menutup bayam tersebut dengan kotak kardus.\n\nKetika saya mencoba melakukan hal yang sama, ③ kali ini bayamnya tumbuh dengan sehat dan subur. Saat dimakan sebagai salad, rasanya sangat lezat.",
+    "R_M5_2": "Saat baru saja datang belajar ke Jepang, saya terkejut ketika masuk ke toko alat tulis. Di negara saya, pensil mekanik tidak banyak dijual, tetapi di toko itu berjejer pensil mekanik dalam jumlah luar biasa, mulai dari yang murah seharga 100 yen hingga yang mahal di atas 5.000 yen. Ketebalan isinya (lead) pun ada dari 0,3 mm hingga 1,5 mm, dan berbagai tingkat kehitaman juga dijual.\n\nPensil mekanik lahir di Inggris, tetapi awalnya hanya ada isi berukuran 1,5 mm atau 1,0 mm. Namun sekitar 60 tahun lalu, sebuah perusahaan Jepang menantang diri membuat isi berukuran 0,5 mm yang tidak mudah patah untuk pertama kalinya di dunia agar kanji yang rumit pun bisa ditulis dengan indah, dan konon berhasil. Sejak saat itu tampaknya pensil mekanik mulai digunakan di seluruh Jepang.\n\nSaya terus menggunakan pensil mekanik sejak datang ke Jepang. Karena tidak seperti pensil biasa yang ujungnya menjadi tumpul, pensil mekanik mudah dipakai untuk menulis huruf kecil dengan rapi. Sekarang yang saya pakai adalah barang murah, tetapi tahun depan setelah mulai bekerja, saya berencana membeli yang sedikit lebih bagus.",
+    "R_M6_1": "Dalam manajemen olahraga profesional seperti bisbol atau sepak bola, menambah jumlah penonton yang datang ke stadion sangatlah penting. Jika pertandingan bagus yang membuat orang ingin menonton lagi terus berlangsung, penonton tentu akan bertambah dengan sendirinya. Namun, sekeras apa pun para pemain berusaha, sulit untuk terus mempertahankan pertandingan seperti itu. Di sinilah ① berbagai inovasi dari pihak pengelola (manajemen) menjadi sangat diperlukan.\n\nSalah satunya adalah ② inovasi pada tempat (stadion) pertandingan. Sebagai contoh, ada stadion yang pada hari pertandingan menyediakan hingga 1.000 jenis makanan dan minuman dari berbagai restoran untuk dipilih. Ada juga tempat yang membuat kursi penonton di mana orang bisa menonton pertandingan sambil barbeku (catatan 1). Pemikirannya adalah menjadikan stadion tempat yang menyenangkan untuk menghabiskan waktu, agar penonton ingin datang lagi. Dari sudut pandang manajemen, penting untuk menciptakan tujuan datang ke stadion selain sekadar menonton pertandingan.\n\nTentu saja, mereka juga berinovasi untuk menambah penonton yang datang menikmati pertandingan. Misalnya, ada cara membagikan tiket gratis agar penonton baru mau datang. Alasannya adalah harapan bahwa jika mereka sudah datang sekali dan menikmati pertandingan, kemungkinan mereka akan membeli tiket di kunjungan berikutnya akan meluas.\n\nAkan tetapi, ada juga pendapat yang menentang ③ pemikiran ini. Penonton yang datang dengan tiket gratis akan merasa harga tiket normal itu mahal. Akibatnya, mereka pada akhirnya tidak mau membeli tiket, sehingga ada pengelola yang berpendapat bahwa pemasukan tidak akan bertambah.\n\nPara pengelola olahraga profesional melakukan berbagai macam inovasi agar penonton mau datang. Caranya memang bermacam-macam, tetapi keinginan agar penonton merasa puas dan mau datang berkali-kali adalah hal yang sama.\n\n(Catatan) Barbeku: Memanggang daging dan sayuran lalu memakannya.",
+    "R_M7_1": "\"Tantangan Kupon Belanja\"\nJika Anda mengumpulkan struk belanja dari toko-toko di Kota Mizuki dan mendaftar, 100 orang pemenang akan mendapatkan kupon belanja senilai 5.000 yen yang bisa dipakai di toko-toko dalam kota.\n\n[Cara Berpartisipasi & Mendaftar]\n① Mengumpulkan Struk\nSilakan berbelanja di toko kebutuhan sehari-hari, toko makanan, dll. di Kota Mizuki yang terdaftar sebagai toko peserta di situs web, dan mintalah struknya.\n【Periode】1 Februari (Senin) – 31 Maret (Rabu)\n・Untuk mendaftar, diperlukan total struk minimal senilai 5.000 yen.\n・Jumlah struk yang diperlukan minimal 5 lembar.\n・Boleh memiliki 2 lembar atau lebih dari toko yang sama, tetapi wajib mengumpulkan struk dengan berbelanja di minimal 3 toko yang berbeda.\n\n② Mendaftar\nTuliskan nama, alamat, dan nomor telepon pada formulir pendaftaran, lalu tempelkan struk yang telah dikumpulkan. Formulir pendaftaran bisa didapatkan di toko-toko yang tercantum di situs web.\n\n<Cara Pengajuan>\nKirimkan melalui pos atau bawa langsung ke Bagian Perdagangan Kota Mizuki.\n1. Jika melalui pos\n【Periode】1 Februari (Senin) – 9 April\n・Jika mengirim lewat pos, masukkan formulir ke amplop, tempelkan prangko, lalu kirim.\n2. Jika membawa langsung\n【Periode】1 Februari (Senin) – 12 April (Senin)\n・Silakan datang pada jam buka loket Bagian Perdagangan (hari kerja pukul 10:00–16:00, khusus hari terakhir 12 April pukul 10:00–17:00). Sabtu dan Minggu tutup.\n\n■ Tentang Kupon Belanja\n・Bagi pemenang, kupon belanja akan dikirimkan sekitar tanggal 20 April.\n・Batas waktu penggunaan kupon belanja adalah 31 Oktober. Silakan cek situs web untuk daftar toko yang menerima kupon.\n\nBagian Perdagangan Kota Mizuki  〒126-0204 Mizuki-shi Nakamachi 2040-1 Balai Kota Mizuki Lantai 3\nTelp: 031-924-1976 ／ Situs web: https://www.facebook.com/bui.yuuki.9"
+  },
+  "answers": {
+    "V01": {
+      "answer": 3,
+      "answer_text": "わって",
+      "prompt_id": "Maaf, adik laki-laki saya tidak sengaja memecahkan ini.",
+      "options_id": ["menendang", "melipat / mematahkan", "memecahkan", "menyentuh"],
+      "explanation_id": "Kanji 「割る」(waru) berarti memecahkan/membelah/membagi. Bentuk -te dari 割る adalah 「割って」(watte). Pilihan lain adalah bacaan kanji berbeda: ① けって (蹴って = menendang), ② おって (折って = mematahkan/melipat), ④ さわって (触って = menyentuh).",
+      "key_notes": ["割る（わる）= memecahkan / membagi", "割ってしまいます = tidak sengaja memecahkan"]
+    },
+    "V02": {
+      "answer": 3,
+      "answer_text": "きほん",
+      "prompt_id": "Saya ingin belajar piano dari dasarnya.",
+      "options_id": ["gihon", "shihon", "kihon", "jihon"],
+      "explanation_id": "Kata 「基本」 dibaca 「きほん」(kihon) yang berarti dasar/fundamental. 「基」 berbunyi 'ki' dan 「本」 berbunyi 'hon'. Pilihan ② しほん adalah bacaan dari 資本 (modal).",
+      "key_notes": ["基本（きほん）= dasar, fundamental"]
+    },
+    "V03": {
+      "answer": 1,
+      "answer_text": "よこ",
+      "prompt_id": "Tolong letakkan tas Anda di samping.",
+      "options_id": ["yoko (di samping)", "soba (di dekat)", "tonari (di sebelah)", "yuka (lantai)"],
+      "explanation_id": "Kanji 「横」 dibaca 「よこ」(yoko) yang berarti sisi/samping atau arah horizontal. Pilihan lain adalah kanji berbeda: ② そば (側), ③ となり (隣), ④ ゆか (床).",
+      "key_notes": ["横（よこ）= samping, sisi"]
+    },
+    "V04": {
+      "answer": 1,
+      "answer_text": "さいしょ",
+      "prompt_id": "Pekerjaan ini hari ini adalah yang pertama kali.",
+      "options_id": ["saisho (pertama / awal)", "saishuu (terakhir)", "saishou (terkecil)", "saishu (tidak baku)"],
+      "explanation_id": "「最初」 dibaca 「さいしょ」(saisho), artinya paling awal/pertama kali. Hati-hati tertukar dengan ② さいしゅう (最終 = terakhir) dan ③ さいしょう (最小 = terkecil).",
+      "key_notes": ["最初（さいしょ）= pertama, awal", "最終（さいしゅう）= terakhir"]
+    },
+    "V05": {
+      "answer": 4,
+      "answer_text": "かえしました",
+      "prompt_id": "Kemarin, Yamada-san mengembalikan [buku] (tercetak '日本' pada soal).",
+      "options_id": ["wakashimashita (merebus)", "modoshimashita (mengembalikan ke posisi semula)", "kashimashita (meminjamkan)", "kaeshimashita (mengembalikan)"],
+      "explanation_id": "Kanji 「返す」 dibaca 「かえす」(kaesu), bentuk lampaunya 「返しました」(kaeshimashita) yang berarti mengembalikan. Pilihan ② 戻す (modosu) berarti mengembalikan ke tempat/kondisi semula, sedangkan ③ 貸す (kasu) artinya meminjamkan.",
+      "key_notes": ["返す（かえす）= mengembalikan (barang pinjaman)"]
+    },
+    "V06": {
+      "answer": 2,
+      "answer_text": "ほうちょう",
+      "prompt_id": "Pisau dapur ini mudah digunakan.",
+      "options_id": ["bouchou", "houchou", "houcho", "boucho"],
+      "explanation_id": "「包丁」 dibaca 「ほうちょう」(houchou) dengan bunyi 'hou' (vokal panjang) dan 'chou' (vokal panjang), artinya pisau dapur. Tidak terjadi rendaku (menjadi b) pada huruf awal 「ほ」.",
+      "key_notes": ["包丁（ほうちょう）= pisau dapur"]
+    },
+    "V07": {
+      "answer": 2,
+      "answer_text": "てきとう",
+      "prompt_id": "Tolong ajari saya cara yang tepat / sesuai.",
+      "options_id": ["tekidou", "tekitou", "teitou", "teidou"],
+      "explanation_id": "「適当」 dibaca 「てきとう」(tekitou). Artinya bisa 'tepat/sesuai' (seperti pada kalimat ini) atau 'asal-asalan' tergantung konteks. 「適」 dibaca 'teki' dan 「当」 dibaca 'tou'.",
+      "key_notes": ["適当（てきとう）= tepat/cocok; asal-asalan (tergantung konteks)"]
+    },
+    "V08": {
+      "answer": 4,
+      "answer_text": "かぐ",
+      "prompt_id": "Karena kamarnya sempit, tidak bisa menaruh perabotan (furnitur) yang besar.",
+      "options_id": ["yaguu", "kaguu", "yagu", "kagu"],
+      "explanation_id": "「家具」 dibaca 「かぐ」(kagu) tanpa vokal panjang di akhir, artinya perabot rumah tangga/furnitur. 「家」 dibaca 'ka' dan 「具」 dibaca 'gu'.",
+      "key_notes": ["家具（かぐ）= perabotan, furnitur"]
+    },
+    "V09": {
+      "answer": 3,
+      "answer_text": "解いて",
+      "prompt_id": "Tolong pecahkan/jawab pertanyaan ini.",
+      "options_id": ["試いて (salah)", "答いて (salah)", "解いて (memecahkan soal)", "調いて (salah)"],
+      "explanation_id": "Kata kerja 「とく」(toku) untuk menyelesaikan soal atau pertanyaan ditulis dengan kanji 「解く」 -> 「解いて」. Kanji 「試す」(tamesu = mencoba), 「答える」(kotaeru = menjawab), dan 「調べる」(shiraberu = memeriksa) tidak berakhiran ～いて.",
+      "key_notes": ["質問・問題を解く（とく）= memecahkan / mengerjakan soal"]
+    },
+    "V10": {
+      "answer": 4,
+      "answer_text": "腰",
+      "prompt_id": "Hari ini pinggang saya agak sakit.",
+      "options_id": ["胸 (dada)", "腹 (perut)", "脇 (sisi tubuh/ketiak)", "腰 (pinggang)"],
+      "explanation_id": "Bagian tubuh 「こし」(koshi) ditulis dengan kanji 「腰」 yang berarti pinggang atau punggung bawah. ① 胸 dibaca むね (dada), ② 腹 dibaca はら/おなか (perut), ③ 脇 dibaca わき (sisi/ketiak).",
+      "key_notes": ["腰（こし）= pinggang", "胸（むね）, 腹（はら）, 脇（わき）"]
+    },
+    "V11": {
+      "answer": 1,
+      "answer_text": "翌週",
+      "prompt_id": "Kuliah dimulai dari minggu berikutnya setelah upacara penerimaan.",
+      "options_id": ["翌週 (minggu berikutnya)", "次週 (minggu depan)", "明週 (tidak lazim)", "遠週 (bukan kata)"],
+      "explanation_id": "「よくしゅう」(yokushuu) = minggu berikutnya (setelah suatu kejadian tertentu), ditulis dengan 「翌週」. Kanji 「翌」 artinya 'berikutnya' (seperti 翌日 = hari berikutnya, 翌年 = tahun berikutnya).",
+      "key_notes": ["翌週（よくしゅう）= minggu berikutnya"]
+    },
+    "V12": {
+      "answer": 3,
+      "answer_text": "低かった",
+      "prompt_id": "Pagi ini suhunya rendah, sehingga airnya membeku.",
+      "options_id": ["寒かった (dingin)", "底かった (salah)", "低かった (rendah)", "暑かった (panas)"],
+      "explanation_id": "Kata sifat 「ひくい」(hikui = rendah) untuk suhu (気温) ditulis dengan kanji 「低い」, bentuk lampaunya 「低かった」. ① 寒かった = samukatta (dingin), ④ 暑かった = atsukatta (panas).",
+      "key_notes": ["気温が低い（ひくい）= suhu udara rendah"]
+    },
+    "V13": {
+      "answer": 1,
+      "answer_text": "方向",
+      "prompt_id": "Danau ada di arah mana?",
+      "options_id": ["方向 (arah)", "方角 (mata angin)", "法向 (salah)", "法角 (salah)"],
+      "explanation_id": "「ほうこう」(houkou) yang berarti arah ditulis 「方向」. Pilihan ② 「方角」 dibaca ほうがく (hougaku = arah mata angin). Pilihan ③ dan ④ bukan kata bahasa Jepang yang valid.",
+      "key_notes": ["方向（ほうこう）= arah", "方角（ほうがく）= arah mata angin"]
+    },
+    "V14": {
+      "answer": 2,
+      "answer_text": "規則",
+      "prompt_id": "Katanya peraturan sekolah akan sedikit berubah.",
+      "options_id": ["規側 (salah)", "規則 (peraturan)", "期則 (salah)", "期側 (salah)"],
+      "explanation_id": "「きそく」(kisoku) berarti peraturan/tata tertib dan ditulis dengan 「規則」. Jangan tertukar kanji 「則」(aturan) dengan 「側」(sisi, gawa) atau 「規」(standar) dengan 「期」(periode).",
+      "key_notes": ["規則（きそく）= peraturan, tata tertib"]
+    },
+    "V15": {
+      "answer": 3,
+      "answer_text": "影響",
+      "prompt_id": "Berkat pengaruh teman yang suka bisbol, saya juga jadi tertarik pada bisbol.",
+      "options_id": ["指定 (penunjukan)", "申請 (pengajuan)", "影響 (pengaruh)", "通知 (pemberitahuan)"],
+      "explanation_id": "Ungkapan 「～の影響で」(atas pengaruh ~) sangat umum untuk menyatakan sebab ketertarikan atau perubahan akibat orang/hal lain. Pilihan lain tidak cocok dengan konteks tertarik karena teman.",
+      "key_notes": ["影響（えいきょう）= pengaruh", "～の影響で = karena pengaruh ~"]
+    },
+    "V16": {
+      "answer": 3,
+      "answer_text": "うらやましい",
+      "prompt_id": "Karena saya tidak pandai menyanyi, saya iri dengan orang yang pandai menyanyi.",
+      "options_id": ["残念 (disayangkan)", "なつかしい (rindu/nostalgia)", "うらやましい (iri/kagum)", "不安 (cemas)"],
+      "explanation_id": "「うらやましい」 berarti iri (dalam arti mengagumi dan ingin seperti itu). Karena pembicara buruk dalam menyanyi, wajar merasa iri terhadap orang yang jago menyanyi.",
+      "key_notes": ["うらやましい = iri (ingin memiliki kemampuan/keadaan orang lain)"]
+    },
+    "V17": {
+      "answer": 1,
+      "answer_text": "我慢",
+      "prompt_id": "Karena garis finis tinggal sedikit lagi, saya berlari sambil menahan sakit di kaki.",
+      "options_id": ["我慢 (menahan/bersabar)", "苦労 (bersusah payah)", "遠慮 (sungkan)", "努力 (berusaha)"],
+      "explanation_id": "Kolokasi alami untuk menahan rasa sakit (痛み) adalah 「痛みを我慢する」(itami wo gaman suru). ② 苦労 = kesusahan, ③ 遠慮 = segan/sungkan, ④ 努力 = usaha keras.",
+      "key_notes": ["我慢する（がまんする）= menahan diri, bersabar (terhadap sakit/keinginan)"]
+    },
+    "V18": {
+      "answer": 2,
+      "answer_text": "消極的",
+      "prompt_id": "Hayashi-san di rapat selalu pasif, jadi jarang menyampaikan pendapatnya sendiri.",
+      "options_id": ["人工的 (buatan)", "消極的 (pasif)", "自動的 (otomatis)", "間接的 (tidak langsung)"],
+      "explanation_id": "「消極的」(shoukyokuteki) berarti pasif atau tidak proaktif, berlawanan dengan 「積極的」(sekkyokuteki = aktif/proaktif). Cocok dengan deskripsi jarang berbicara di rapat.",
+      "key_notes": ["消極的（しょうきょくてき）= pasif", "積極的（せっきょくてき）= aktif/proaktif"]
+    },
+    "V19": {
+      "answer": 2,
+      "answer_text": "経由",
+      "prompt_id": "Bus ini setelah berangkat dari stasiun, melewati perpustakaan lalu pergi ke museum seni.",
+      "options_id": ["移動 (berpindah)", "経由 (melalui/via)", "進行 (maju/berlangsung)", "下車 (turun kendaraan)"],
+      "explanation_id": "「～を経由して」(via / melalui suatu titik persinggahan) digunakan untuk rute transportasi yang melewati suatu tempat sebelum ke tujuan akhir.",
+      "key_notes": ["経由（けいゆ）= via, melewati rute tertentu"]
+    },
+    "V20": {
+      "answer": 4,
+      "answer_text": "仲",
+      "prompt_id": "Kakak-beradik itu hubungannya sangat akrab, katanya hampir tidak pernah bertengkar.",
+      "options_id": ["組 (kelompok/kelas)", "間 (antara)", "形 (bentuk)", "仲 (hubungan akrab)"],
+      "explanation_id": "Frasa tetap 「仲がいい」(naka ga ii = hubungannya baik/akrab), ditulis dengan 「仲」. Karena soal sudah memiliki 「ので」 tanpa kata sifat di belakang, kata 「仲」 dibaca bersama konteks: catatan pada kalimat soal bermakna 「とても仲がいいので」 (atau pola kata sifat-nya: 仲がいい / 仲よし).",
+      "key_notes": ["仲がいい（なかがいい）= akrab, berhubungan baik"]
+    },
+    "V21": {
+      "answer": 2,
+      "answer_text": "取り出した",
+      "prompt_id": "Untuk membuka pintu rumah, saya mengeluarkan kunci dari dalam (saku/robot - tercetak ロボット).",
+      "options_id": ["取り付けた (memasang)", "取り出した (mengeluarkan/mengambil dari dalam)", "引き受けた (menerima tanggung jawab)", "引き落とした (menarik dana/menjatuhkan)"],
+      "explanation_id": "「取り出す」(toridasu) berarti mengambil keluar dari dalam suatu wadah/tempat (ポケット/ロボットの中から). ① 取り付ける = memasang, ③ 引き受ける = menyanggupi/menerima tugas, ④ 引き落とす = memotong/mendebit.",
+      "key_notes": ["取り出す（とりだす）= mengeluarkan dari dalam"]
+    },
+    "V22": {
+      "answer": 1,
+      "answer_text": "一度に",
+      "prompt_id": "Meskipun diberi tahu banyak hal sekaligus, saya tidak bisa mengingatnya.",
+      "options_id": ["一度に (sekaligus)", "偶然 (kebetulan)", "十分 (cukup)", "平等に (secara setara)"],
+      "explanation_id": "「一度に」(ichido ni) berarti sekaligus / dalam satu waktu. Sangat sesuai dengan situasi diberi banyak instruksi bersamaan sehingga sulit diingat.",
+      "key_notes": ["一度に（いちどに）= sekaligus, dalam sekali waktu"]
+    },
+    "V23": {
+      "answer": 4,
+      "answer_text": "アクセス",
+      "prompt_id": "Karena akses dari bandara ke hotel ini bagus, banyak tamu dari luar negeri.",
+      "options_id": ["ストップ (berhenti)", "セット (set/atur)", "テイクアウト (bawa pulang)", "アクセス (akses transportasi)"],
+      "explanation_id": "Kata serapan 「アクセスがいい」(aksesnya mudah/bagus) sering digunakan untuk menggambarkan kemudahan transportasi menuju suatu lokasi dari stasiun atau bandara.",
+      "key_notes": ["アクセス = akses (kemudahan menjangkau lokasi)"]
+    },
+    "V24": {
+      "answer": 3,
+      "answer_text": "あきらめた",
+      "prompt_id": "Saya ingin pergi ke konser penyanyi favorit, tapi karena tiketnya mahal dan tidak bisa beli, saya menyerah untuk pergi.",
+      "options_id": ["きらった (membenci)", "うたがった (mencurigai)", "あきらめた (menyerah/mengurungkan niat)", "うばった (merampas)"],
+      "explanation_id": "「諦める」(akirameru) berarti menyerah atau mengurungkan niat karena suatu keadaan tidak memungkinkan. ① 嫌う = membenci, ② 疑う = mencurigai, ④ 奪う = merampas.",
+      "key_notes": ["諦める（あきらめる）= menyerah, mengurungkan niat"]
+    },
+    "V25": {
+      "answer": 1,
+      "answer_text": "うろうろ",
+      "prompt_id": "Karena tidak tahu tempat naik taksi, saya berjalan mondar-mandir/kebingungan di sekitar stasiun.",
+      "options_id": ["うろうろ (mondar-mandir/berkeliaran bingung)", "ときどき (kadang-kadang)", "ざあざあ (suara hujan deras)", "ちかちか (berkedip-kedip)"],
+      "explanation_id": "Onomatope 「うろうろ」(urouro) menggambarkan berjalan berkeliling tanpa arah yang jelas karena bingung atau mencari sesuatu. Cocok dengan 「歩き回った」(berjalan berkeliling).",
+      "key_notes": ["うろうろ = mondar-mandir / berjalan ke sana kemari tanpa tujuan jelas"]
+    },
+    "V26": {
+      "answer": 2,
+      "answer_text": "全然売れました",
+      "prompt_id": "Produk ini sudah habis terjual.",
+      "options_id": ["ほとんど売れました (hampir semuanya terjual)", "全然売れました (terjual seluruhnya - sesuai kunci resmi)", "あまり売れませんでした (tidak begitu laku)", "全然売れませんでした (sama sekali tidak laku)"],
+      "explanation_id": "「売り切れました」(urikiremashita) berarti 'habis terjual seluruhnya' (semua stok habis = 全部売れました). Pada lembar soal cetak ini, opsi ② tertulis 「全然売れました」 (yang pada kunci jawaban resmi disamakan dengan 「全部売れました」 sebagai padanan 'terjual habis').",
+      "key_notes": ["売り切れる（うりきれる）= habis terjual (stok kosong)"]
+    },
+    "V27": {
+      "answer": 2,
+      "answer_text": "曲がって",
+      "prompt_id": "Di sana jalannya menikung (berkelok), jadi harap berhati-hati.",
+      "options_id": ["狭くなって (menjadi sempit)", "曲がって (berbelok/menikung)", "込んで (macet/ramai)", "暗くなった (menjadi gelap)"],
+      "explanation_id": "「カーブしている」(kaabu shite iru, dari bahasa Inggris 'curve') artinya jalan tersebut menikung/melengkung, yang bersinonim langsung dengan 「曲がっている」(magatte iru).",
+      "key_notes": ["カーブする = menikung", "曲がる（まがる）= berbelok, melengkung"]
+    },
+    "V28": {
+      "answer": 1,
+      "answer_text": "つまらない",
+      "prompt_id": "Malam ini tidak ada siapa pun di rumah, jadi membosankan.",
+      "options_id": ["つまらない (membosankan)", "怖い (menakutkan)", "さびしい (kesepian)", "忙しい (sibuk)"],
+      "explanation_id": "「退屈だ」(taikutsu da) berarti bosan/membosankan karena tidak ada aktivitas menarik, paling dekat maknanya dengan ① 「つまらない」. (Catatan: ③ さびしい lebih ke rasa sepi secara emosional).",
+      "key_notes": ["退屈（たいくつ）= bosan, membosankan ≈ つまらない"]
+    },
+    "V29": {
+      "answer": 4,
+      "answer_text": "すぐに",
+      "prompt_id": "Saya langsung pergi ke toko yang diperkenalkan di TV.",
+      "options_id": ["初めて (pertama kali)", "やっと (akhirnya)", "たまに (sesekali)", "すぐに (segera/langsung)"],
+      "explanation_id": "「さっそく」(sassoku) berarti 'segera/langsung tanpa menunda-nunda', bersinonim dengan ④ 「すぐに」.",
+      "key_notes": ["さっそく = segera, langsung ≈ すぐに"]
+    },
+    "V30": {
+      "answer": 3,
+      "answer_text": "大きい",
+      "prompt_id": "Celana ini longgar, jadi saya ingin celana lain.",
+      "options_id": ["古い (tua/lama)", "小さい (kecil)", "大きい (besar)", "薄い (tipis)"],
+      "explanation_id": "「ゆるい」(yurui) saat membicarakan ukuran pakaian berarti longgar/kebesaran, sehingga maknanya paling dekat dengan ③ 「大きい」(besar).",
+      "key_notes": ["ゆるい = longgar (kebalikan dari きつい = sempit/ketat)"]
+    },
+    "V31": {
+      "answer": 4,
+      "answer_text": "その仕事は医学の[[u]]知識[[/u]]がないとできない。",
+      "prompt_id": "Pilih penggunaan kata 「知識」(pengetahuan) yang paling tepat.",
+      "options_id": [
+        "Saya tidak punya pengetahuan kapan dompet saya jatuh. (Salah: seharusnya 記憶 = ingatan)",
+        "Apakah Anda punya pengetahuan di mana guntingnya? (Salah: seharusnya 知っていますか)",
+        "Di pesta juga datang banyak orang yang saya punya pengetahuan. (Salah: seharusnya 知り合い = kenalan)",
+        "Pekerjaan itu tidak bisa dilakukan jika tidak memiliki pengetahuan kedokteran. (Benar)"
+      ],
+      "explanation_id": "「知識」(chishiki) adalah pengetahuan teoretis/akademis/bidang ilmu (seperti 医学の知識 = pengetahuan medis). Opsi ① salah karena seharusnya 記憶 (ingatan), ② seharusnya 知っていますか (tahu), dan ③ seharusnya 知り合い (kenalan).",
+      "key_notes": ["知識（ちしき）= pengetahuan (bidang ilmu/informasi)", "医学の知識 = pengetahuan kedokteran"]
+    },
+    "V32": {
+      "answer": 3,
+      "answer_text": "この広場で歌を歌うと声がよく[[u]]ひびく[[/u]]。",
+      "prompt_id": "Pilih penggunaan kata 「ひびく」(menggema/bergaung) yang paling tepat.",
+      "options_id": [
+        "Dari dapur tercium bau enak yang menggema. (Salah: bau memakai においがする/ただよう)",
+        "Teknologi ini adalah sesuatu yang menggema dari luar negeri 100 tahun lalu. (Salah: seharusnya 伝わった = masuk/diwariskan)",
+        "Jika menyanyi di lapangan/alun-alun ini, suara akan menggema dengan baik. (Benar)",
+        "Rumor bahwa direktur akan berganti menggema di seluruh perusahaan. (Salah: rumor memakai 広まっている = menyebar)"
+      ],
+      "explanation_id": "「響く」(hibiku) berarti menggema/bergaung/bergetar dan digunakan terutama untuk suara (声・音). Opsi ③ 「声がよくひびく」 sangat tepat. Bau, teknologi, atau rumor tidak memakai kata 「ひびく」 secara harfiah seperti pada opsi lainnya.",
+      "key_notes": ["響く（ひびく）= menggema, bergaung (suara/bunyi)"]
+    },
+    "V33": {
+      "answer": 4,
+      "answer_text": "今建てている家が[[u]]完成[[/u]]したら、ぜひ遊びに来てください。",
+      "prompt_id": "Pilih penggunaan kata 「完成」(selesai dibangun/rampung) yang paling tepat.",
+      "options_id": [
+        "Karena pendapat semua orang telah rampung menjadi satu... (Salah: seharusnya まとまった)",
+        "Impian putri saya sejak kecil telah rampung menjadi dokter. (Salah: seharusnya かなって = terwujud)",
+        "Karena pernikahan kerabat telah rampung... (Salah: pernikahan memakai 決まる/終わる)",
+        "Jika rumah yang sedang dibangun sekarang sudah selesai (rampung), silakan datang berkunjung. (Benar)"
+      ],
+      "explanation_id": "「完成」(kansei) digunakan untuk selesainya pembuatan bangunan, karya, atau proyek (seperti 家・建物・作品が完成する). Opsi ① seharusnya まとまる, ② seharusnya かなう (impian terwujud), ③ tidak cocok untuk pernikahan.",
+      "key_notes": ["完成（かんせい）= selesai sempurna, rampung (bangunan/karya/produk)"]
+    },
+    "V34": {
+      "answer": 2,
+      "answer_text": "寝坊をして、[[u]]あわてて[[/u]]家を出たので、携帯電話を忘れてきてしまった。",
+      "prompt_id": "Pilih penggunaan kata 「あわてる」(panik/terburu-buru) yang paling tepat.",
+      "options_id": [
+        "Karena kemarin hujan deras, hari ini air sungai mengalir dengan panik. (Salah: air memakai 勢いよく/激しく)",
+        "Karena kesiangan dan terburu-buru (panik) keluar rumah, saya lupa membawa ponsel. (Benar)",
+        "Demi menang lomba maraton, saya terus berlari panik sampai garis finis. (Salah: seharusnya 一生懸命/全力で)",
+        "Karena restoran itu populer, stafnya selalu bekerja dengan panik. (Salah: lebih tepat 忙しそうに)"
+      ],
+      "explanation_id": "「慌てる」(awateru) berarti panik, gugup, atau tergesa-gesa karena terlambat/kaget (untuk manusia). Opsi ② 「寝坊をして、あわてて家を出た」 adalah contoh penggunaan klasik yang sangat natural.",
+      "key_notes": ["慌てる（あわてる）= panik, gugup, tergesa-gesa"]
+    },
+    "V35": {
+      "answer": 1,
+      "answer_text": "服はインターネットの写真だけではなく、[[u]]実物[[/u]]を見てから買いたい。",
+      "prompt_id": "Pilih penggunaan kata 「実物」(barang aslinya/fisik nyata) yang paling tepat.",
+      "options_id": [
+        "Untuk pakaian, saya ingin membeli setelah melihat barang aslinya, bukan hanya foto di internet. (Benar)",
+        "Saat itu saya tidak mengerti perasaan barang aslinya. (Salah: seharusnya 本当の)",
+        "Saat belanja di department store, barang aslinya tidak cukup sehingga bayar pakai kartu kredit. (Salah: seharusnya 現金 = uang tunai)",
+        "Karena gugup saat presentasi gagal, tapi barang aslinya bisa melakukannya lebih baik. (Salah: seharusnya 本番/実際)"
+      ],
+      "explanation_id": "「実物」(jitsubutsu) berarti benda/barang yang sesungguhnya (lawan dari foto, gambar, atau replika). Opsi ① membandingkan foto internet dengan barang fisiknya, sehingga sangat tepat.",
+      "key_notes": ["実物（じつぶつ）= wujud asli, barang fisik nyata"]
+    },
+    "G01": {
+      "answer": 4,
+      "answer_text": "を",
+      "prompt_id": "Setelah sekian lama bertemu dengan teman zaman kuliah, kami menghabiskan waktu yang menyenangkan.",
+      "options_id": ["で (di/dengan)", "に (pada/ke)", "が (subjek)", "を (objek)"],
+      "explanation_id": "Kata kerja 「過ごす」(sugosu = menghabiskan [waktu]) adalah kata kerja transitif yang membutuhkan partikel objek 「を」: 「時間を過ごす」(menghabiskan waktu).",
+      "key_notes": ["時間を過ごす（じかんをすごす）= menghabiskan waktu"]
+    },
+    "G02": {
+      "answer": 2,
+      "answer_text": "どちらへも",
+      "prompt_id": "Di dekat rumah saya ada 2 supermarket, dan ke mana pun (keduanya) bisa pergi jalan kaki jadi praktis.",
+      "options_id": ["どちらから (dari mana)", "どちらへも (ke keduanya)", "どちらかでも (bahkan salah satu)", "どちらかまで (sampai salah satu)"],
+      "explanation_id": "Kata tanya + partikel arah + 「も」 seperti 「どちらへも」 berarti 'ke keduanya / ke mana pun di antara keduanya' (dalam kalimat positif = kedua-duanya). Karena keduanya dekat, ke dua-duanya bisa jalan kaki.",
+      "key_notes": ["どちらへも = ke keduanya (arah)"]
+    },
+    "G03": {
+      "answer": 1,
+      "answer_text": "として",
+      "prompt_id": "[Kakak/orang yang] sejak kecil sangat menyukai bus bekerja sebagai sopir bus.",
+      "options_id": ["として (sebagai)", "のほうが (lebih dari)", "にとって (bagi)", "のほかに (selain)"],
+      "explanation_id": "Pola 「[Profesi/Peran] + として」 berarti 'sebagai (peran/profesi)'. 「バスの運転手として働いている」 = bekerja sebagai sopir bus. (Catatan: teks asli cetakan PDF melewatkan kata subjek seperti 兄 sebelum は).",
+      "key_notes": ["N + として = sebagai N (profesi, status, peran)"]
+    },
+    "G04": {
+      "answer": 2,
+      "answer_text": "結局",
+      "prompt_id": "Pagi ini karena bangun kesiangan dan hampir terlambat rapat, saya naik taksi, tetapi jalannya macet dan pada akhirnya tetap terlambat.",
+      "options_id": ["つい (tanpa sadar/tak sengaja)", "結局 (pada akhirnya)", "次第に (lama-kelamaan)", "ほとんど (hampir seluruhnya)"],
+      "explanation_id": "「結局」(kekkyoku) berarti 'pada akhirnya / ujung-ujungnya' (setelah melalui suatu proses atau usaha tertentu). Meskipun sudah naik taksi, hasil akhirnya tetap terlambat.",
+      "key_notes": ["結局（けっきょく）= pada akhirnya, akhirnya"]
+    },
+    "G05": {
+      "answer": 2,
+      "answer_text": "聞く",
+      "prompt_id": "Setiap kali mendengar lagu ini, saya teringat masa-masa kuliah.",
+      "options_id": ["聞き (bentuk-masu)", "聞く (bentuk kamus)", "聞いた (bentuk lampau)", "聞いている (sedang mendengar)"],
+      "explanation_id": "Pola tata bahasa N3 「～たびに」(setiap kali ~) menempel pada Kata Kerja bentuk kamus (辞書形) atau Kata Benda + の. Jadi bentuk yang tepat adalah 「聞くたびに」.",
+      "key_notes": ["V(kamus) / Nの + たびに = setiap kali ~"]
+    },
+    "G06": {
+      "answer": 1,
+      "answer_text": "するかは",
+      "prompt_id": "(Di kampus)\nYuuki: \"An-san, setelah lulus mau bagaimana?\"\nAn: \"Saya akan pulang ke negara asal, tapi mengenai mau melakukan apa setelah pulang, saya belum memutuskan.\"",
+      "options_id": ["するかは", "するかが", "することは", "することが"],
+      "explanation_id": "Klausa tanya tidak langsung menggunakan kata tanya (どう) membutuhkan 「～か」 sebelum kata kerja 「決めていません」. Partikel 「は」 dipakai untuk menekankan topik/kontras dengan klausa sebelumnya ('Pulangnya sudah pasti, tapi apa yang akan dilakukan... belum diputuskan').",
+      "key_notes": ["[Kata Tanya] ～か(は)まだ決めていません = belum memutuskan apakah/bagaimana ~"]
+    },
+    "G07": {
+      "answer": 1,
+      "answer_text": "着てみると",
+      "prompt_id": "Sweter yang saya beli di internet sudah sampai. Saya sempat khawatir ukurannya mungkin agak besar, tapi saat dicoba dipakai ternyata pas sekali.",
+      "options_id": ["着てみると (ketika dicoba pakai)", "着たのだから (karena sudah memakai)", "着るとしたら (seandainya memakai)", "着ていることで (karena sedang memakai)"],
+      "explanation_id": "Gabungan 「～てみる」(mencoba melakukan) + 「～と」(ketika/ternyata...) membentuk 「着てみると」, yang menyatakan penemuan fakta tak terduga setelah mencoba memakainya.",
+      "key_notes": ["Vてみると = ketika mencoba melakukan V, ternyata..."]
+    },
+    "G08": {
+      "answer": 4,
+      "answer_text": "出さないといけないのに",
+      "prompt_id": "(Di kampus)\nA: \"Hari ini setelah kelas, mau pergi makan malam tidak?\"\nB: \"Maaf, setelah kelas aku berencana pergi ke perpustakaan. Padahal besok aku harus mengumpulkan laporan, tapi belum selesai.\"",
+      "options_id": [
+        "出したほうがよくても (meski lebih baik mengumpulkan)",
+        "出さなくてもいいのに (padahal tidak perlu mengumpulkan)",
+        "出してはいけなくても (meski tidak boleh mengumpulkan)",
+        "出さないといけないのに (padahal harus mengumpulkan)"
+      ],
+      "explanation_id": "「～ないといけない」 berarti 'harus ~', diikuti 「のに」(padahal) untuk menyatakan kontras dengan 「まだ終わってなくて」(belum selesai juga). Jadi 「あしたレポートを出さないといけないのにまだ終わってなくて」.",
+      "key_notes": ["Vないといけない = harus melakukan V", "～のに = padahal"]
+    },
+    "G09": {
+      "answer": 3,
+      "answer_text": "続けられている",
+      "prompt_id": "Festival musim panas ini, sejak lebih dari 100 tahun lalu, terus dilestarikan/dilanjutkan oleh orang-orang yang tinggal di kota ini.",
+      "options_id": [
+        "続けてもらえる (bisa mendapatkan kelanjutan)",
+        "続けさせられる (dipaksa melanjutkan)",
+        "続けられている (terus dilanjutkan [pasif])",
+        "続けてくれている (melanjutkan untuk kita)"
+      ],
+      "explanation_id": "Subjek kalimat adalah benda tak bernyawa 「この夏祭り」(Festival musim panas ini) dan pelakunya ditandai dengan 「～によって」(oleh ~). Maka wajib menggunakan bentuk pasif berkelanjutan 「続けられている」(terus dilanjutkan/dipertahankan).",
+      "key_notes": ["Nは ～によって V(pasif) = N di-V oleh ~"]
+    },
+    "G10": {
+      "answer": 1,
+      "answer_text": "買ったの",
+      "prompt_id": "A: \"Kue kering ini enak ya. Beli di mana?\"\nB: \"Di Sakura Department Store lho.\"",
+      "options_id": ["買ったの", "買ったよね", "買ったことある", "買ったんじゃない"],
+      "explanation_id": "Dalam percakapan kasual, kalimat tanya untuk meminta informasi/penjelasan memakai 「～の？」 (bentuk kasual dari 「～んですか」): 「どこで買ったの？」 (Beli di mana?).",
+      "key_notes": ["[Kata Tanya] ～の？ = pertanyaan kasual untuk mencari penjelasan (= ～んですか)"]
+    },
+    "G11": {
+      "answer": 3,
+      "answer_text": "しておいてください",
+      "prompt_id": "(Di ruang rapat)\nA: \"Terima kasih atas rapatnya. Ruang rapat ini nanti akan dipakai lagi, jadi tolong biarkan AC-nya tetap menyala.\"\nB: \"Baik, mengerti.\"",
+      "options_id": [
+        "していませんか (tidakkah Anda membuat)",
+        "なっていませんか (tidakkah menjadi)",
+        "しておいてください (tolong biarkan tetap demikian)",
+        "なっておいてください (salah secara tata bahasa)"
+      ],
+      "explanation_id": "「～たままにする」(membiarkan tetap dalam keadaan tertentu) digabung dengan 「～ておく」(melakukan untuk persiapan ke depan) menjadi 「つけたままにしておいてください」 (tolong biarkan tetap menyala untuk penggunaan nanti). 「なる」 adalah kata kerja intransitif sehingga tidak bisa dengan 「～ておく」 untuk instruksi ke orang lain.",
+      "key_notes": ["～たままにしておく = membiarkan tetap dalam kondisi tersebut sebagai persiapan"]
+    },
+    "G12": {
+      "answer": 2,
+      "answer_text": "悪いことではない",
+      "prompt_id": "Di majalah yang saya baca kemarin tertulis, \"Melupakan itu tidak selalu merupakan hal yang buruk.\"",
+      "options_id": ["悪いことなのだ", "悪いことではない", "悪いことのはずだ", "悪いことかもしれない"],
+      "explanation_id": "Kata keterangan 「必ずしも」(kanarazushimo = tidak selalu / belum tentu) selalu berpasangan dengan bentuk negatif di akhir kalimat (否定形), yaitu 「～ではない」「～とは限らない」「～ない」.",
+      "key_notes": ["必ずしも ～ない / ～ではない = tidak selalu ~ (pola pasangan wajib negatif)"]
+    },
+    "G13": {
+      "answer": 3,
+      "answer_text": "なさいますか",
+      "prompt_id": "Mahasiswa: \"Apakah Sensei biasanya berolahraga sesuatu?\"\nGuru: \"Ya. Saya kadang-kadang pergi bermain golf.\"",
+      "options_id": [
+        "いたしますか (merendah - melakukan)",
+        "まいりますか (merendah - pergi/datang)",
+        "なさいますか (hormat - melakukan)",
+        "いらっしゃいますか (hormat - ada/pergi/datang)"
+      ],
+      "explanation_id": "Mahasiswa bertanya tentang aktivitas guru (スポーツをする), sehingga harus memakai bentuk hormat (尊敬語 / sonkeigo) dari 「する」 yaitu 「なさいますか」. ① 「いたします」 dan ② 「まいります」 adalah bentuk merendah (謙譲語) yang hanya dipakai untuk diri sendiri.",
+      "key_notes": ["する -> なさる (hormat/sonkeigo)", "する -> いたす (merendah/kenjougo)"]
+    },
+    "G14": {
+      "answer": 4,
+      "answer_text": "いいにおい",
+      "order_sequence": [3, 2, 4, 1],
+      "ordered_sentence": "朝、近所のパン屋の前を通ると、パン [3 の] [2 焼ける] [4★ いいにおい] [1 が] する。",
+      "prompt_id": "Di pagi hari, ketika melewati depan toko roti di sekitar rumah, tercium aroma harum roti yang sedang dipanggang.",
+      "options_id": ["が", "焼ける", "の", "いいにおい"],
+      "explanation_id": "Susunan yang tepat adalah 3 → 2 → 4(★) → 1: 「パンの焼けるいいにおいがする」. Di sini 「パンの焼ける」 adalah anak kalimat yang menerangkan 「いいにおい」(dalam anak kalimat, partikel が bisa diganti の), lalu ditutup pola 「においがする」(tercium bau). Jadi posisi ★ ditempati oleh ④ 「いいにおい」.",
+      "key_notes": ["～の(が)焼けるいいにおいがする = tercium bau harum ~ yang sedang dipanggang"]
+    },
+    "G15": {
+      "answer": 2,
+      "answer_text": "歩く",
+      "order_sequence": [3, 1, 2, 4],
+      "ordered_sentence": "平日はなかなか運動する時間がないので、日常生活の中で、エレベーターではなくて階段を [3 使う] [1 とか] [2★ 歩く] [4 スピードを速くする] とかしている。",
+      "prompt_id": "Karena hari kerja jarang punya waktu berolahraga, dalam keseharian saya melakukan hal seperti memakai tangga alih-alih lift atau mempercepat langkah kaki.",
+      "options_id": ["とか", "歩く", "使う", "スピードを速くする"],
+      "explanation_id": "Menggunakan pola pencontohan 「～とか～とかする」 (melakukan hal seperti A atau B). Susunan kalimat yang alami dan benar secara tata bahasa adalah: 「階段を [3 使う] [1 とか]、[2 歩く] [4 スピードを速くする] とかしている。」 (memakai tangga atau mempercepat kecepatan berjalan). Urutan yang tepat adalah 3 → 1 → 2(★) → 4, sehingga slot ke-3 (★) diisi oleh ② 「歩く」.\n\n(Catatan: PDF kunci jawaban tidak resmi JLPTMogi sempat keliru menandai posisi ke-4 [④] sebagai ★, padahal posisi ★ pada lembar soal ada di slot ke-3.)",
+      "key_notes": ["Vとか Vとかしている = melakukan hal-hal seperti V1 atau V2", "歩くスピードを速くする = mempercepat langkah kaki"]
+    },
+    "G16": {
+      "answer": 3,
+      "answer_text": "ことが",
+      "order_sequence": [4, 2, 3, 1],
+      "ordered_sentence": "始めた [4 ばかりなので] [2 覚えなければいけない] [3★ ことが] [1 多くて] 大変ですが、楽しいです。",
+      "prompt_id": "Morita: \"Nishiyama-san, bagaimana kerja paruh waktu barunya?\"\nNishiyama: \"Karena baru saja mulai, hal yang harus diingat ada banyak sehingga melelahkan, tapi menyenangkan.\"",
+      "options_id": ["多くて", "覚えなければいけない", "ことが", "ばかりなので"],
+      "explanation_id": "Setelah 「始めた」(bentuk-ta) diikuti 「ばかりなので」(karena baru saja ~), lalu klausa 「覚えなければいけないことが多い」(banyak hal yang harus diingat). Susunan lengkap: 4 → 2 → 3(★) → 1. Posisi ★ adalah ③ 「ことが」.",
+      "key_notes": ["Vたばかり = baru saja melakukan V", "覚えなければいけないことが多い = banyak hal yang harus dihafalkan"]
+    },
+    "G17": {
+      "answer": 4,
+      "answer_text": "眺め",
+      "order_sequence": [2, 1, 4, 3],
+      "ordered_sentence": "初めて登山をしたとき、山の上からの景色を見て、「 [2 なんて] [1 きれいな] [4★ 眺め] [3 なんだろう] 」と感動した。",
+      "prompt_id": "Saat pertama kali mendaki gunung, melihat pemandangan dari puncak gunung saya terharu berkata, \"Betapa indahnya pemandangan ini!\"",
+      "options_id": ["きれいな", "なんて", "なんだろう", "眺め"],
+      "explanation_id": "Pola kalimat seruan kekaguman 「なんて ～ なんだろう / なのだろう」(Betapa ~nya!). 「なんてきれいな眺めなんだろう」 (Betapa indahnya pemandangan ini). Susunan: 2 → 1 → 4(★) → 3. Maka ★ adalah ④ 「眺め」(nagame = pemandangan).",
+      "key_notes": ["なんて ～ なんだろう = betapa ~-nya! (ungkapan kagum)", "眺め（ながめ）= pemandangan"]
+    },
+    "G18": {
+      "answer": 1,
+      "answer_text": "結婚するんだ",
+      "order_sequence": [4, 3, 1, 2],
+      "ordered_sentence": "（会社で）田中「ねえ、知ってる？営業課の山下さん、来月 [4 受付の林さん] [3 と] [1★ 結婚するんだ] [2 って] 。」",
+      "prompt_id": "(Di kantor)\nTanaka: \"Hei, tahu tidak? Yamashita-san dari Divisi Penjualan, katanya bulan depan akan menikah dengan Hayashi-san dari bagian resepsionis lho.\"",
+      "options_id": ["結婚するんだ", "って", "と", "受付の林さん"],
+      "explanation_id": "Pola desas-desus/kabar kasual 「～んだって」(katanya ~). Susunan yang logis adalah 「[4 受付の林さん] [3 と] [1 結婚するんだ] [2 って]」 (menikah dengan Hayashi-san dari resepsionis, katanya). Urutan: 4 → 3 → 1(★) → 2.",
+      "key_notes": ["～んだって = katanya ~ (penyampaian kabar secara kasual)", "Aと結婚する = menikah dengan A"]
+    },
+    "G19": {
+      "answer": 3,
+      "answer_text": "話しかけてくれました",
+      "prompt_id": "Setiap kali saya pergi ke kedai itu, Pak Hayashi selalu mengajak saya mengobrol (untuk saya).",
+      "options_id": [
+        "話しかけていました (sedang mengajak bicara - kurang nuansa pemberian)",
+        "話しかけてあげました (saya mengajak bicara beliau - salah arah)",
+        "話しかけてくれました (beliau mengajak saya bicara)",
+        "話しかけてもらいました (saya mendapat ajakan bicara - subjeknya harus saya)"
+      ],
+      "explanation_id": "Subjek kalimatnya adalah 「林さんは」(Pak Hayashi) dan penerimanya adalah penulis (私). Ketika orang lain melakukan hal baik kepada pembicara (私), kita wajib menggunakan 「～てくれる」 -> 「話しかけてくれました」.",
+      "key_notes": ["[Orang lain]は (私に) Vてくれる = orang lain melakukan V untuk saya"]
+    },
+    "G20": {
+      "answer": 4,
+      "answer_text": "それから",
+      "prompt_id": "Pak Hayashi selalu memberi saya nasihat yang baik. [Selain itu / Lalu], karena kami berdua suka film, kami juga sering membicarakan film.",
+      "options_id": ["確かに (memang)", "ところが (akan tetapi)", "例えば (misalnya)", "それから (selain itu / lalu)"],
+      "explanation_id": "Paragraf ini menambah informasi lain mengenai kebersamaan mereka (selain ngobrol soal kopi dan curhat kehidupan di Jepang, mereka juga suka membahas film). Kata penghubung penambahan yang tepat adalah ④ 「それから」(selain itu/kemudian).",
+      "key_notes": ["それから = selain itu, lalu (menambah topik/poin baru)"]
+    },
+    "G21": {
+      "answer": 2,
+      "answer_text": "のような",
+      "prompt_id": "Di Jepang, saya tidak menyangka bisa mendapat teman seperti Pak Hayashi.",
+      "options_id": ["にも (kepada/juga)", "のような (seperti)", "にだけ (hanya kepada)", "のほかに (selain)"],
+      "explanation_id": "Frasa 「林さんのような友達」 berarti 'teman seperti Pak Hayashi' (N1のようなN2). Konteksnya menegaskan bahwa ia tidak pernah membayangkan bisa berteman dengan seseorang yang berusia jauh lebih tua seperti Pak Hayashi.",
+      "key_notes": ["N1 + のような + N2 = N2 seperti N1"]
+    },
+    "G22": {
+      "answer": 1,
+      "answer_text": "会えて",
+      "prompt_id": "Saya sangat senang/bersyukur bisa bertemu dengan Pak Hayashi di Jepang.",
+      "options_id": ["会えて (bisa bertemu)", "会うから (karena bertemu)", "会えるのが (hal bisa bertemu)", "会っても (meskipun bertemu)"],
+      "explanation_id": "Pola ungkapan syukur/lega adalah 「V(potensial bentuk-te) + よかった」: 「会えてよかったです」 (Untunglah / Senang sekali saya bisa bertemu [dengan beliau]). Bentuk potensial dari 会う adalah 会える -> bentuk-te 「会えて」.",
+      "key_notes": ["Vてよかった = untunglah / senang rasanya sudah V", "会う -> 会える (bisa bertemu) -> 会えてよかった"]
+    },
+    "R23": {
+      "answer": 4,
+      "answer_text": "部長会議を延期するかどうか、明日の15時に連絡する。",
+      "prompt_id": "Apa yang ingin diberitahukan oleh Nomura-san melalui email ini?",
+      "options_id": [
+        "Rapat Kepala Bagian ditunda ke minggu depan.",
+        "Rapat Kepala Bagian diadakan besok pukul 15:00.",
+        "Rapat Kepala Bagian tetap diadakan lusa tanpa memandang cuaca.",
+        "Apakah Rapat Kepala Bagian akan ditunda atau tidak, akan diberitahukan besok pukul 15:00."
+      ],
+      "explanation_id": "Dalam email disebutkan bahwa jika besok dipastikan topan melintas di Tokyo barulah rapat ditunda (belum diputuskan sekarang), dan 「最終的なご連絡は、明日11日(木)の15時にメールでいたします」(pemberitahuan final akan disampaikan besok tanggal 11 pukul 15:00). Maka ④ yang paling akurat.",
+      "key_notes": ["～かどうか = apakah ~ atau tidak", "延期する（えんきする）= menunda"]
+    },
+    "R24": {
+      "answer": 3,
+      "answer_text": "体を動かさないのに、コンピューターゲームをスポーツと言っているから。",
+      "prompt_id": "Tertulis \"merasa heran (janggal)\", mengapa demikian?",
+      "options_id": [
+        "Karena meski masih SMA, cucunya bilang ikut turnamen E-sports terkenal.",
+        "Karena mendengar bahwa gim komputer juga ada turnamennya.",
+        "Karena meskipun tidak menggerakkan tubuh, gim komputer disebut sebagai olahraga (sports).",
+        "Karena bisa menjadi guru yang sejak kecil diimpikan. (Pengalih yang sama sekali tidak ada di teks)"
+      ],
+      "explanation_id": "Pada paragraf pertama penulis bingung mengapa gim komputer disebut turnamen olahraga, lalu di kalimat terakhir dijelaskan 「体を動かすことをスポーツだと思っていた私は驚いた」(Saya yang mengira olahraga adalah menggerakkan tubuh merasa terkejut). Jadi alasannya adalah ③.",
+      "key_notes": ["不思議な気がする = merasa heran / janggal"]
+    },
+    "R25": {
+      "answer": 1,
+      "answer_text": "5月7日までに留学生課で参加と練習の申し込みをして、29日の10時に会場へ行く。",
+      "prompt_id": "Bagi orang yang ingin ikut lomba karaoke dan ingin berlatih di lokasi pada hari H, apa yang harus dilakukan?",
+      "options_id": [
+        "Mendaftar partisipasi dan latihan di Bagian Mahasiswa Asing paling lambat 7 Mei, lalu datang ke lokasi tanggal 29 pukul 10:00.",
+        "Mendaftar partisipasi dan latihan paling lambat 7 Mei, lalu datang tanggal 29 pukul 12:00.",
+        "Hanya mendaftar partisipasi paling lambat 7 Mei, lalu datang tanggal 29 pukul 10:00.",
+        "Mendaftar partisipasi dan latihan paling lambat 29 Mei pukul 10:00, lalu datang pukul 12:00."
+      ],
+      "explanation_id": "Pada pengumuman tertulis: batas pendaftaran di 留学生課 adalah 5月7日(金). Jika ingin berlatih di pagi hari (希望者は午前中に練習), waktu berkumpulnya adalah 10時 (bukan 12時), dan harus sekalian mendaftar latihan saat mendaftar lomba (参加の申し込みのときに、練習も申し込んでください). Jadi ① benar semua syaratnya.",
+      "key_notes": ["～までに = paling lambat sebelum ~", "希望者（きぼうしゃ）= orang yang berminat"]
+    },
+    "R26": {
+      "answer": 4,
+      "answer_text": "昼寝で、30分ぐらいで自然に起きるためには、昼寝の直前にコーヒーを飲むといい。",
+      "prompt_id": "Apa yang ingin disampaikan oleh penulis bacaan ini?",
+      "options_id": [
+        "Karena kopi membuat tidak bisa tidur, sebaiknya tidak diminum sebelum tidur siang.",
+        "Agar konsentrasi meningkat, sebaiknya minum kopi dalam 30 menit setelah tidur siang.",
+        "Agar tidak tidur siang terlalu lama, sebaiknya minum kopi 30 menit sebelum tidur siang.",
+        "Agar bisa bangun alami dalam waktu sekitar 30 menit saat tidur siang, sebaiknya minum kopi tepat sebelum tidur siang."
+      ],
+      "explanation_id": "Teks menjelaskan bahwa efek kafein yang membuat mata terjaga muncul sekitar 30 menit setelah diminum (飲んでから約30分後に出る). Oleh karena itu, jika diminum tepat sebelum tidur siang (昼寝の前に飲むと), kita bisa bangun secara alami sekitar 30 menit kemudian (30分ぐらいで自然に目が覚める) tanpa kebablasan tidur terlalu lama. Opsi ③ keliru karena jika diminum 30 menit *sebelum* tidur siang, efek kafein justru sudah bekerja saat baru akan mulai tidur!\n\n(Catatan: PDF kunci jawaban tidak resmi JLPTMogi sempat keliru menandai opsi ③.)",
+      "key_notes": ["昼寝（ひるね）= tidur siang", "直前（ちょくぜん）= tepat sebelum", "目が覚める = terjaga / terbangun"]
+    },
+    "R27": {
+      "answer": 1,
+      "answer_text": "自分で野菜を育てること。",
+      "prompt_id": "Tertulis \"① sempat menyerah\", apa yang ia menyerah untuk lakukan?",
+      "options_id": [
+        "Menanam sayuran sendiri.",
+        "Tinggal di rumah yang memiliki halaman atau balkon.",
+        "Meminta teman mengajari cara menanam sayuran.",
+        "Menanam bayam di dalam kamar."
+      ],
+      "explanation_id": "Kalimat sebelumnya berbunyi: 「私は、前から自分で野菜を育てたいと思っていました。私のうちには庭もベランダもないので、①諦めていたのですが...」(Sejak dulu saya ingin menanam sayuran sendiri. Karena rumah saya tidak punya halaman maupun balkon, saya sempat menyerah...). Jadi yang ia pasrah/menyerah adalah ① menanam sayuran sendiri.",
+      "key_notes": ["諦める（あきらめる）= menyerah / mengurungkan niat"]
+    },
+    "R28": {
+      "answer": 2,
+      "answer_text": "ホウレンソウが全部枯れてしまったから。",
+      "prompt_id": "Tertulis \"② merasa kecewa\", mengapa ia merasa kecewa?",
+      "options_id": [
+        "Karena tunas bayam tidak kunjung muncul.",
+        "Karena semua bayamnya layu dan mati.",
+        "Karena pengetahuan temannya tentang bayam ternyata salah.",
+        "Karena bayam yang tumbuh baik hanya sedikit."
+      ],
+      "explanation_id": "Di akhir paragraf kedua tertulis jelas: 「ところが、だんだん葉が黄色くなって、全部枯れてしまったのです」(Akan tetapi, daunnya makin menguning dan semuanya layu/mati). Peristiwa itulah yang membuatnya merasa ② がっかりして (kecewa).",
+      "key_notes": ["枯れる（かれる）= layu, mati mengering (untuk tanaman)", "がっかりする = kecewa"]
+    },
+    "R29": {
+      "answer": 4,
+      "answer_text": "夜、ホウレンソウに光が当たらないようにしたから。",
+      "prompt_id": "Tertulis \"③ kali ini tumbuh dengan subur/sehat\", mengapa bisa tumbuh sehat?",
+      "options_id": [
+        "Karena membuat bayam lebih banyak terkena cahaya pada siang hari.",
+        "Karena mengurangi cahaya ke bayam pada siang hari.",
+        "Karena membuat bayam terkena cahaya pada malam hari.",
+        "Karena menjaga agar bayam tidak terkena cahaya pada malam hari."
+      ],
+      "explanation_id": "Temannya memberitahu bahwa 「ホウレンソウは夜になったら、光が当たってはいけない」(saat malam tiba bayam tidak boleh terkena cahaya) dan menutupinya dengan kardus. Penulis meniru cara itu sehingga ③ bayam tumbuh subur. Maka jawabannya ④.",
+      "key_notes": ["光が当たる = terkena cahaya"]
+    },
+    "R30": {
+      "answer": 2,
+      "answer_text": "たくさんの種類のシャーペンや芯が売られていたこと。",
+      "prompt_id": "Tertulis \"merasa terkejut\", hal apa di toko alat tulis yang membuatnya terkejut?",
+      "options_id": [
+        "Bahwa pensil mekanik jarang dijual.",
+        "Bahwa banyak sekali jenis pensil mekanik dan isinya yang dijual.",
+        "Bahwa hanya pensil mekanik berharga mahal saja yang dijual.",
+        "Bahwa toko itu khusus menjual isi pensil mekanik saja."
+      ],
+      "explanation_id": "Paragraf 1 menjelaskan: mulai dari 100 yen sampai di atas 5.000 yen, jumlahnya sangat banyak (すごい数), serta isi (芯) tersedia dari ketebalan 0,3 mm hingga 1,5 mm dengan berbagai tingkat kehitaman. Ini merangkum opsi ② (banyak jenis pensil mekanik & isi yang dijual).",
+      "key_notes": ["文房具店（ぶんぼうぐてん）= toko alat tulis", "芯（しん）= isi pensil mekanik"]
+    },
+    "R31": {
+      "answer": 2,
+      "answer_text": "日本の会社が、細くて折れにくい芯を作ってから。",
+      "prompt_id": "Sejak kapan pensil mekanik mulai dipakai di seluruh Jepang?",
+      "options_id": [
+        "Setelah perusahaan Jepang membuat isi yang tebal dan tidak mudah patah.",
+        "Setelah perusahaan Jepang membuat isi yang tipis (halus) dan tidak mudah patah.",
+        "Setelah perusahaan Jepang mulai menjual pensil mekanik buatan Inggris di Jepang.",
+        "Setelah perusahaan Jepang membuat pensil mekanik untuk pertama kalinya di dunia."
+      ],
+      "explanation_id": "Di paragraf 2 tertulis: awalnya hanya ada isi 1,5 mm dan 1,0 mm, lalu perusahaan Jepang berhasil membuat isi 0,5 mm yang tidak mudah patah (0.5mmの折れにくい芯) ->「それからシャーペンが日本中で使われるようになったらしい」. 0,5 mm jauh lebih tipis dari 1,0–1,5 mm, sehingga ② (細くて折れにくい芯) tepat. Pensil mekanik sendiri lahir di Inggris (bukan Jepang), sehingga ④ salah.",
+      "key_notes": ["折れにくい = tidak mudah patah"]
+    },
+    "R32": {
+      "answer": 2,
+      "answer_text": "小さい字が書きやすいから。",
+      "prompt_id": "Mengapa \"saya\" sekarang menggunakan pensil mekanik?",
+      "options_id": [
+        "Karena dipakai di seluruh Jepang.",
+        "Karena huruf kecil mudah ditulis dengan rapi.",
+        "Karena bisa dibeli lebih murah daripada pensil.",
+        "Karena membeli barang yang mahal dan bagus."
+      ],
+      "explanation_id": "Di paragraf 3 penulis berkata: 「私は、来日してからずっとシャーペンを愛用している。鉛筆のように先が丸くならず、小さい字がきれいに書けるからだ。」 (Karena ujungnya tidak membulat/tumpul seperti pensil, huruf kecil bisa ditulis dengan rapi). Jadi jawabannya ②.",
+      "key_notes": ["愛用する（あいようする）= memakai barang kesayangan secara rutin"]
+    },
+    "R33": {
+      "answer": 3,
+      "answer_text": "選手がいい試合をし続けて客を増やすことは、難しいから。",
+      "prompt_id": "Tertulis \"① berbagai inovasi dari pengelola menjadi diperlukan\", mengapa demikian?",
+      "options_id": [
+        "Karena para pemain tidak peduli pada upaya menambah penonton.",
+        "Karena sebagus apa pun pertandingan yang dimainkan pemain, itu tidak memengaruhi jumlah penonton.",
+        "Karena sulit bagi pemain untuk terus-menerus memainkan pertandingan bagus demi menambah penonton.",
+        "Karena para pemain tidak berusaha sehingga penonton berkurang."
+      ],
+      "explanation_id": "Kalimat tepat sebelum bagian yang digarisbawahi adalah: 「しかし、どんなに選手が努力しても、そのような試合をずっと続けるのは難しい。そこで、①...」(Namun sekeras apa pun pemain berusaha, sulit terus mempertahankan pertandingan bagus seperti itu. Oleh karena itu...). Alasan langsungnya adalah ③.",
+      "key_notes": ["工夫（くふう）= inovasi, siasat, upaya kreatif"]
+    },
+    "R34": {
+      "answer": 4,
+      "answer_text": "会場で試合以外に飲食も楽しんでもらうための工夫。",
+      "prompt_id": "Tertulis \"② inovasi pada tempat pertandingan\", contoh inovasi seperti apa yang dituliskan?",
+      "options_id": [
+        "Inovasi memperjelas petunjuk restoran di dalam stadion.",
+        "Inovasi mempermudah pemesanan makanan dan minuman di stadion.",
+        "Inovasi kursi penonton agar bisa berkonsentrasi menonton pertandingan.",
+        "Inovasi agar penonton bisa menikmati makan dan minum selain pertandingan di stadion."
+      ],
+      "explanation_id": "Paragraf 2 mencontohkan pemilihan 1.000 jenis makanan/minuman dan kursi penonton tempat bisa barbeku sambil menonton, lalu menyimpulkan 「試合を見ること以外にも会場に来る目的を作ることが重要なのだ」(penting menciptakan tujuan datang selain menonton pertandingan). Ini sesuai persis dengan ④.",
+      "key_notes": ["飲食（いんしょく）= makan dan minum"]
+    },
+    "R35": {
+      "answer": 3,
+      "answer_text": "無料のチケットで試合を楽しんだ客は、次はチケットを買って来るだろう。",
+      "prompt_id": "Tertulis \"③ pemikiran ini\", pemikiran seperti apakah yang dimaksud?",
+      "options_id": [
+        "Jika penonton bertambah dengan membagikan tiket gratis, semangat para pemain akan meningkat.",
+        "Meskipun membagikan tiket gratis, hampir tidak akan ada penonton yang datang menonton.",
+        "Penonton yang sudah menikmati pertandingan dengan tiket gratis, berikutnya mungkin akan membeli tiket dan datang lagi.",
+        "Penonton yang menikmati pertandingan dengan tiket gratis, berikutnya pun tidak akan membeli tiket."
+      ],
+      "explanation_id": "「この考え方」 merujuk pada kalimat langsung di akhir paragraf sebelumnya: 「一度会場に来て試合を楽しんでくれたら、次はチケットを買って来てくれる可能性が広がるという考えからだ」(Karena pemikiran bahwa sekali datang dan menikmati pertandingan, kemungkinan mereka akan membeli tiket di lain waktu akan meningkat). Jadi jawabannya ③.",
+      "key_notes": ["無料（むりょう）= gratis"]
+    },
+    "R36": {
+      "answer": 1,
+      "answer_text": "プロスポーツの経営者が、試合会場に来る客を増やすためにしていること。",
+      "prompt_id": "Apa tema utama dari keseluruhan bacaan ini?",
+      "options_id": [
+        "Hal-hal yang dilakukan pengelola olahraga profesional untuk menambah jumlah penonton yang datang ke stadion.",
+        "Hal-hal yang dilakukan pengelola olahraga profesional untuk membuat para pemain menjadi kuat.",
+        "Hal-hal yang dilakukan pengelola olahraga profesional untuk menjadikan stadion tempat yang bisa dinikmati penonton.",
+        "Hal-hal yang dilakukan pengelola olahraga profesional agar penonton bisa menonton pertandingan dengan murah."
+      ],
+      "explanation_id": "Paragraf pembuka, isi (inovasi stadion + inovasi tiket gratis), dan paragraf penutup (「プロスポーツの経営者は、客に来てもらうために、いろいろな工夫をしている」) semuanya berfokus pada upaya pengelola olahraga profesional untuk mendatangkan/menambah penonton ke stadion. Opsi ③ hanya mencakup satu paragraf (par. 2), sedangkan ① merangkum keseluruhan bacaan.",
+      "key_notes": ["経営者（けいえいしゃ）= pengelola / pihak manajemen"]
+    },
+    "R37": {
+      "answer": 3,
+      "answer_text": "東さん。",
+      "prompt_id": "Keempat orang berikut berbelanja di toko peserta antara 1 Feb – 31 Mar. Siapakah yang memenuhi syarat mendaftar \"Tantangan Kupon Belanja\"?",
+      "options_id": [
+        "Morita-san (2 toko — gugur: minimal 3 toko)",
+        "You-san (4 struk — gugur: minimal 5 struk)",
+        "Azuma-san (4 toko, 6 struk, 6.100 yen — MEMENUHI SEMUA SYARAT)",
+        "Claire-san (4.340 yen — gugur: minimal 5.000 yen)"
+      ],
+      "explanation_id": "Syarat di bagian ① selebaran adalah:\n1. Total struk minimal 5.000 yen\n2. Jumlah struk minimal 5 lembar\n3. Berbelanja di minimal 3 toko berbeda\n\nMari cek tabel:\n• 森田さん: 2 toko (gagal syarat minimal 3 toko)\n• ヨウさん: 4 lembar struk (gagal syarat minimal 5 lembar)\n• 東さん: 4 toko (≥3), 6 lembar (≥5), 6.100 yen (≥5.000) -> LULUS semua syarat!\n• クレアさん: 4.340 yen (gagal syarat minimal 5.000 yen).",
+      "key_notes": ["以上（いじょう）= minimal / lebih dari atau sama dengan", "必ず3つ以上の店 = wajib minimal 3 toko"]
+    },
+    "R38": {
+      "answer": 4,
+      "answer_text": "明日の10時から17時までに商業課に持参する。",
+      "prompt_id": "Nakamura-san ingin mendaftar dan sudah menyiapkan formulir. Hari ini adalah hari Minggu, 11 April. Bagaimana ia harus menyerahkan formulirnya?",
+      "options_id": [
+        "Kirim lewat pos hari ini, atau bawa langsung besok pukul 10:00–17:00. (Salah: batas pos sudah lewat tanggal 9 April)",
+        "Bawa langsung hari ini pukul 10:00–16:00, atau besok pukul 10:00–17:00. (Salah: hari ini Minggu tutup)",
+        "Bawa langsung ke Bagian Perdagangan besok pukul 10:00–16:00. (Salah: besok 12 April hari terakhir buka s/d 17:00)",
+        "Bawa langsung ke Bagian Perdagangan besok pukul 10:00–17:00. (Benar)"
+      ],
+      "explanation_id": "Hari ini Minggu, 11 April:\n• Jalur pos (郵送) berakhir pada 9 April -> sudah lewat.\n• Jalur bawa langsung (持参) berlaku s/d Senin 12 April (besok). Hari ini Minggu loket tutup (土日は休みです).\n• Jam buka loket biasanya 10:00–16:00, TETAPI khusus hari terakhir 12 April (最終日4月12日) dibuka pukul 10:00–17:00. Jadi Nakamura-san harus membawanya besok pukul 10:00–17:00 (opsi ④).",
+      "key_notes": ["持参（じさん）= membawa langsung", "郵送（ゆうそう）= mengirim lewat pos", "最終日（さいしゅうび）= hari terakhir"]
+    }
+  }
+}

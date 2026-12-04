@@ -1,0 +1,15 @@
+{
+  "default_exam": "2024-07",
+  "exams": [
+    {
+      "id": "2024-07",
+      "title": "JLPT N3 · July 2024",
+      "japanese_title": "2024年7月・日本語能力試験 N3",
+      "sections_included": ["vocabulary", "grammar", "reading"],
+      "sections_excluded": ["listening"],
+      "total_questions": 73,
+      "questions_path": "data/exams/2024-07/questions.json",
+      "answer_key_path": "data/exams/2024-07/answer_key.json"
+    }
+  ]
+}
