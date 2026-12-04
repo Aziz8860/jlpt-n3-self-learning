@@ -73,6 +73,8 @@ const state = {
   examSubmitted: false
 };
 
+const ACTIVE_EXAM_STORAGE_KEY = 'jlpt_n3_active_exam';
+
 function getStorageKey(examId) {
   return `jlpt_n3_state_${examId || state.currentExamId}`;
 }
@@ -158,8 +160,17 @@ async function loadAppData() {
 function loadSavedState() {
   const urlParams = new URLSearchParams(window.location.search);
   const reqExam = urlParams.get('exam');
+  let savedExam = null;
+  try {
+    savedExam = localStorage.getItem(ACTIVE_EXAM_STORAGE_KEY);
+  } catch (e) {
+    console.warn('Could not read active exam from localStorage:', e);
+  }
+
   if (reqExam && state.examsData[reqExam]) {
     state.currentExamId = reqExam;
+  } else if (savedExam && state.examsData[savedExam]) {
+    state.currentExamId = savedExam;
   } else if (state.manifest && state.manifest.default_exam && state.examsData[state.manifest.default_exam]) {
     state.currentExamId = state.manifest.default_exam;
   } else {
@@ -233,7 +244,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   try {
     await loadAppData();
     loadSavedState();
-    populateExamSelector();
+    renderExamVersionBar();
     initUI();
     syncControlsToState();
     updateSectionHeader();
@@ -259,14 +270,58 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 });
 
-function populateExamSelector() {
-  const select = document.getElementById('exam-select');
-  if (!select || !state.manifest) return;
+function getSavedAnsweredCount(examId) {
+  if (examId === state.currentExamId) {
+    return Object.keys(state.userAnswers).length;
+  }
+  try {
+    const raw = localStorage.getItem(getStorageKey(examId));
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed && parsed.userAnswers) {
+        return Object.keys(parsed.userAnswers).length;
+      }
+    }
+  } catch (e) {
+    return 0;
+  }
+  return 0;
+}
+
+function renderExamVersionBar() {
+  const container = document.getElementById('exam-version-buttons');
+  if (!container || !state.manifest) return;
 
   const exams = state.manifest.exams || [];
-  select.innerHTML = exams.map(ex => (
-    `<option value="${escapeHtml(ex.id)}" ${ex.id === state.currentExamId ? 'selected' : ''}>${escapeHtml(ex.title)}</option>`
-  )).join('');
+  container.innerHTML = exams.map(ex => {
+    const isActive = ex.id === state.currentExamId;
+    const total = ex.total_questions || 73;
+    const answered = getSavedAnsweredCount(ex.id);
+    const shortLabel = ex.short_label || ex.id;
+    const periodLabel = ex.period_label || ex.title;
+    return `
+      <button type="button" onclick="switchExam('${escapeJsString(ex.id)}')" class="exam-version-btn ${isActive ? 'is-active' : ''}">
+        <span>📅</span>
+        <span>${escapeHtml(shortLabel)} · ${escapeHtml(periodLabel)}</span>
+        <span class="exam-version-progress">${answered}/${total}</span>
+      </button>
+    `;
+  }).join('');
+}
+
+function switchExam(examId) {
+  if (!examId || !state.examsData[examId] || examId === state.currentExamId) return;
+  state.currentExamId = examId;
+  try {
+    localStorage.setItem(ACTIVE_EXAM_STORAGE_KEY, examId);
+  } catch (e) {
+    console.warn('Could not save active exam:', e);
+  }
+  restoreExamStateFromStorage(examId);
+  syncControlsToState();
+  updateSectionHeader();
+  renderApp();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function syncControlsToState() {
@@ -278,16 +333,6 @@ function syncControlsToState() {
 }
 
 function initUI() {
-  document.getElementById('exam-select')?.addEventListener('change', (e) => {
-    const nextId = e.target.value;
-    if (nextId && state.examsData[nextId]) {
-      state.currentExamId = nextId;
-      restoreExamStateFromStorage(nextId);
-      syncControlsToState();
-      updateSectionHeader();
-      renderApp();
-    }
-  });
 
   document.getElementById('toggle-show-answers')?.addEventListener('change', (e) => {
     state.showAnswers = e.target.checked;
@@ -443,6 +488,7 @@ function updateSectionHeader() {
 // Main Rendering
 // ==========================================================================
 function renderApp() {
+  renderExamVersionBar();
   renderQuestionList();
   renderGridNav();
   updateStats();
@@ -558,6 +604,17 @@ function renderPassageCard(passage, translationId, showTranslation) {
           ${formatJapaneseRichText(passage.content)}
         </div>
 
+        ${Array.isArray(passage.tables) && passage.tables.length ? `
+          <div class="passage-tables-wrap">
+            ${passage.tables.map(tbl => `
+              <div>
+                ${tbl.caption ? `<p class="passage-table-caption">${escapeHtml(tbl.caption)}</p>` : ''}
+                ${renderQuestionTable(tbl)}
+              </div>
+            `).join('')}
+          </div>
+        ` : ''}
+
         ${showTranslation && translationId ? `
           <div class="indo-translation-box" style="margin-top:0.9rem;">
             <div class="indo-box-title">
@@ -649,13 +706,20 @@ function renderQuestionCard(q) {
 
         ${q.table ? renderQuestionTable(q.table) : ''}
 
-        ${isRevealed && ansObj && ansObj.prompt_id ? `
+        ${isRevealed && ansObj && (ansObj.prompt_id || ansObj.prompt_romaji) ? `
           <div class="indo-translation-box">
-            <div class="indo-box-title">
-              <span>🇮🇩</span>
-              <span>Arti Soal / Kalimat:</span>
-            </div>
-            <p class="indo-translation-text">${escapeHtml(ansObj.prompt_id)}</p>
+            ${ansObj.prompt_romaji ? `
+              <div class="romaji-line">
+                <strong>Romaji:</strong> ${escapeHtml(ansObj.prompt_romaji)}
+              </div>
+            ` : ''}
+            ${ansObj.prompt_id ? `
+              <div class="indo-box-title">
+                <span>🇮🇩</span>
+                <span>Arti Soal / Kalimat:</span>
+              </div>
+              <p class="indo-translation-text">${escapeHtml(ansObj.prompt_id)}</p>
+            ` : ''}
           </div>
         ` : ''}
       </div>
@@ -725,6 +789,7 @@ function renderOptionBtn(q, optIndex, optText, ansObj, isRevealed, userAns) {
   const isSelected = userAns === optIndex;
   const isCorrectChoice = ansObj && ansObj.answer === optIndex;
   const optIndo = (ansObj && ansObj.options_id && ansObj.options_id[optIndex - 1]) ? ansObj.options_id[optIndex - 1] : null;
+  const optRomaji = (ansObj && ansObj.options_romaji && ansObj.options_romaji[optIndex - 1]) ? ansObj.options_romaji[optIndex - 1] : null;
 
   let cls = '';
   let rightIcon = '<span class="radio-dot"></span>';
@@ -750,6 +815,7 @@ function renderOptionBtn(q, optIndex, optText, ansObj, isRevealed, userAns) {
         <span class="option-num-badge">${optIndex}</span>
         <div class="option-text-col">
           <span class="option-jp-text">${formatJapaneseRichText(optText)}</span>
+          ${isRevealed && optRomaji ? `<span class="option-romaji-text">${escapeHtml(optRomaji)}</span>` : ''}
           ${isRevealed && optIndo ? `<span class="option-indo-text">(${escapeHtml(optIndo)})</span>` : ''}
         </div>
       </div>
@@ -772,6 +838,7 @@ function renderExplanationBlock(ansObj) {
             Susunan Kalimat Lengkap (★ Order: ${ansObj.order_sequence.join(' → ')}):
           </span>
           ${escapeHtml(ansObj.ordered_sentence)}
+          ${ansObj.ordered_sentence_romaji ? `<p class="romaji-line romaji-line--indigo">${escapeHtml(ansObj.ordered_sentence_romaji)}</p>` : ''}
         </div>
       ` : ''}
       ${Array.isArray(ansObj.key_notes) && ansObj.key_notes.length ? `

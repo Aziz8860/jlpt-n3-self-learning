@@ -32,11 +32,6 @@
 
         <!-- Controls -->
         <div class="header-controls">
-          <div class="exam-select-wrap">
-            <label for="exam-select" class="exam-select-label">Exam</label>
-            <select id="exam-select" class="exam-select"></select>
-          </div>
-
           <!-- Show Answers & Explanations Toggle -->
           <div class="toggle-pill">
             <label for="toggle-show-answers" class="toggle-label">
@@ -62,6 +57,16 @@
       </div>
     </div>
   </header>
+
+  <!-- Homepage Exam Version Switcher Bar -->
+  <nav class="exam-version-bar" aria-label="Exam Version Switcher">
+    <div class="container">
+      <div class="exam-version-inner">
+        <span class="exam-version-label">📚 Exam Version</span>
+        <div id="exam-version-buttons" class="exam-version-pills"></div>
+      </div>
+    </div>
+  </nav>
 
   <!-- Section Switcher Bar (Vocabulary / Grammar / Reading / All — No Listening) -->
   <nav class="section-nav">

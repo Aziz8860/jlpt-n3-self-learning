@@ -1,15 +1,31 @@
 {
-  "default_exam": "2024-07",
+  "default_exam": "2024-12",
   "exams": [
     {
       "id": "2024-07",
+      "short_label": "2024/07",
+      "period_label": "July 2024",
       "title": "JLPT N3 · July 2024",
       "japanese_title": "2024年7月・日本語能力試験 N3",
       "sections_included": ["vocabulary", "grammar", "reading"],
       "sections_excluded": ["listening"],
       "total_questions": 73,
+      "has_romaji": false,
       "questions_path": "data/exams/2024-07/questions.json",
       "answer_key_path": "data/exams/2024-07/answer_key.json"
+    },
+    {
+      "id": "2024-12",
+      "short_label": "2024/12",
+      "period_label": "Dec 2024",
+      "title": "JLPT N3 · December 2024",
+      "japanese_title": "2024年12月・日本語能力試験 N3",
+      "sections_included": ["vocabulary", "grammar", "reading"],
+      "sections_excluded": ["listening"],
+      "total_questions": 73,
+      "has_romaji": true,
+      "questions_path": "data/exams/2024-12/questions.json",
+      "answer_key_path": "data/exams/2024-12/answer_key.json"
     }
   ]
 }
