@@ -1,6 +1,19 @@
 {
-  "default_exam": "2024-12",
+  "default_exam": "2023-07",
   "exams": [
+    {
+      "id": "2023-07",
+      "short_label": "2023/07",
+      "period_label": "July 2023",
+      "title": "JLPT N3 · July 2023",
+      "japanese_title": "2023年7月・日本語能力試験 N3",
+      "sections_included": ["vocabulary", "grammar", "reading"],
+      "sections_excluded": ["listening"],
+      "total_questions": 73,
+      "has_romaji": true,
+      "questions_path": "data/exams/2023-07/questions.json",
+      "answer_key_path": "data/exams/2023-07/answer_key.json"
+    },
     {
       "id": "2024-07",
       "short_label": "2024/07",

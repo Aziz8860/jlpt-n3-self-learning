@@ -1,12 +1,30 @@
 """Validate all JLPT N3 JSON datasets in data/manifest.json, official answers, romaji, and bundle.js."""
 
 import json
+import re
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
 
 EXPECTED_ANSWERS_BY_EXAM = {
+    "2023-07": {
+        # Vocabulary (35)
+        "V01": 3, "V02": 3, "V03": 4, "V04": 4, "V05": 1, "V06": 2, "V07": 2, "V08": 1,
+        "V09": 3, "V10": 2, "V11": 1, "V12": 3, "V13": 4, "V14": 1,
+        "V15": 1, "V16": 2, "V17": 4, "V18": 2, "V19": 3, "V20": 4, "V21": 3, "V22": 3, "V23": 1, "V24": 1, "V25": 4,
+        "V26": 4, "V27": 3, "V28": 4, "V29": 2, "V30": 1,
+        "V31": 2, "V32": 1, "V33": 3, "V34": 2, "V35": 4,
+        # Grammar (22)
+        "G01": 4, "G02": 3, "G03": 4, "G04": 1, "G05": 2, "G06": 4, "G07": 4, "G08": 2, "G09": 3, "G10": 3, "G11": 2, "G12": 1, "G13": 3,
+        "G14": 2, "G15": 1, "G16": 1, "G17": 3, "G18": 4,
+        "G19": 1, "G20": 3, "G21": 2, "G22": 2,
+        # Reading (16)
+        "R23": 3, "R24": 2, "R25": 1, "R26": 2,
+        "R27": 2, "R28": 4, "R29": 3, "R30": 3, "R31": 4, "R32": 1,
+        "R33": 3, "R34": 4, "R35": 4, "R36": 1,
+        "R37": 4, "R38": 2,
+    },
     "2024-07": {
         # Vocabulary (35)
         "V01": 3, "V02": 3, "V03": 1, "V04": 1, "V05": 4, "V06": 2, "V07": 2, "V08": 4,
@@ -129,7 +147,14 @@ def validate_exam(exam_entry: dict) -> dict:
         if q["section"] == "grammar" and q["mondai"] == 2:
             seq = ans.get("order_sequence")
             assert isinstance(seq, list) and sorted(seq) == [1, 2, 3, 4], f"[{exam_id}] {qid}: invalid order_sequence"
-            assert seq[2] == expected_ans, f"[{exam_id}] {qid}: 3rd item in order_sequence must equal answer"
+            slots = re.findall(r"__|★", q.get("star_template", ""))
+            assert len(slots) == 4 and slots.count("★") == 1, (
+                f"[{exam_id}] {qid}: star_template must contain 4 slots with 1 ★, got {slots}"
+            )
+            star_idx = slots.index("★")
+            assert seq[star_idx] == expected_ans, (
+                f"[{exam_id}] {qid}: slot {star_idx + 1} (★) item {seq[star_idx]} != expected {expected_ans}"
+            )
             assert isinstance(ans.get("ordered_sentence"), str) and ans["ordered_sentence"].strip(), (
                 f"[{exam_id}] {qid}: missing ordered_sentence"
             )

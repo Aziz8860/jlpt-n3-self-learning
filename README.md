@@ -1,12 +1,12 @@
 # JLPT N3 Offline Self-Learning Simulator (Non-Listening)
 
-Interactive offline practice & self-study web app for **JLPT N3** (**July 2024** & **December 2024**), excluding the **聴解 (Choukai / Listening)** section. Designed for direct offline access via `file://`—just double-click `index.html`.
+Interactive offline practice & self-study web app for **JLPT N3** (**July 2023**, **July 2024**, & **December 2024**), excluding the **聴解 (Choukai / Listening)** section. Designed for direct offline access via `file://`—just double-click `index.html`.
 
 ## Quick Start (100% Offline)
 1. Double-click `index.html` to open it in any modern browser (Chrome, Edge, Firefox).
 2. No internet connection or local web server is required—all styles, scripts, question data, answer keys, romaji, and Indonesian explanations are stored locally.
-3. Use the **Exam Version** bar at the top of the homepage (`2024/07 · July 2024` / `2024/12 · Dec 2024`) to switch exam sets; each exam's answers and bookmarks are saved independently in `localStorage`.
-4. Toggle **Show Answers & Explanations** at the top right to switch between **Exam Mode** and **Practice Mode** with romaji, Indonesian translations, detailed explanations (including why the other options are wrong in `2024-12`), and study notes.
+3. Use the **Exam Version** bar at the top of the homepage (`2023/07 · July 2023` / `2024/07 · July 2024` / `2024/12 · Dec 2024`) to switch exam sets; each exam's answers and bookmarks are saved independently in `localStorage`.
+4. Toggle **Show Answers & Explanations** at the top right to switch between **Exam Mode** and **Practice Mode** with romaji, Indonesian translations, detailed explanations (including why the other options are wrong in `2023-07` and `2024-12`), and study notes.
 
 ## Folder Structure
 ```text
@@ -17,9 +17,12 @@ jlpt-n3-project/
 │   ├── css/styles.css                # Self-contained offline UI stylesheet
 │   └── js/app.js                     # Multi-exam state, OMR navigator, grading, romaji & Japanese TTS
 ├── data/
-│   ├── manifest.json                 # Exam registry (2024-07, 2024-12, and future N3 exams)
+│   ├── manifest.json                 # Exam registry (2023-07, 2024-07, 2024-12, and future N3 exams)
 │   ├── bundle.js                     # Offline file:// data bundle compiled from JSON files
 │   └── exams/
+│       ├── 2023-07/
+│       │   ├── questions.json        # 73 non-listening questions + 9 shared passages (incl. Mondai 7 table)
+│       │   └── answer_key.json       # Official answers, romaji, Indonesian translations & full distractor explanations
 │       ├── 2024-07/
 │       │   ├── questions.json        # 73 non-listening questions + 9 shared passages
 │       │   └── answer_key.json       # Official answers, Indonesian translations & explanations
@@ -29,6 +32,7 @@ jlpt-n3-project/
 ├── scripts/
 │   ├── build_bundle.py               # Compiles JSON files into data/bundle.js
 │   └── validate_data.py              # Validates all exams (73 Qs each), answers, passages, romaji & bundle.js
+├── jlpt-n3-2023-07.pdf               # Original July 2023 exam PDF (untouched, gitignored)
 ├── jlpt-n3-2024-07.pdf               # Original July 2024 exam PDF (untouched, gitignored)
 ├── jlpt-n3-2024-12.pdf               # Original Dec 2024 exam PDF (untouched, gitignored)
 └── answer keys/                      # Original answer key PDFs (untouched, gitignored)
